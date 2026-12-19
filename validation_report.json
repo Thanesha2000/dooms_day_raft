@@ -1,0 +1,42 @@
+{
+  "project": "ASK STARK",
+  "status": "passed",
+  "inputs": {
+    "marvel_movies.json": {
+      "collection": "films",
+      "records_found": 79,
+      "records_indexable": 79,
+      "records_skipped": 0
+    },
+    "marvel_characters.json": {
+      "collection": "characters",
+      "records_found": 34,
+      "records_indexable": 34,
+      "records_skipped": 0
+    },
+    "marvel_events.json": {
+      "collection": "event_records",
+      "records_found": 54,
+      "records_indexable": 54,
+      "records_skipped": 0
+    },
+    "doomsday_user_watch_notes.json": {
+      "collection": "scene_notes",
+      "records_found": 19,
+      "records_indexable": 19,
+      "records_skipped": 0
+    }
+  },
+  "document_counts": {
+    "movies": 79,
+    "characters": 34,
+    "events": 54,
+    "watch_notes": 19,
+    "glossary": 7
+  },
+  "warnings": [],
+  "persona_indexed": false,
+  "total_documents": 193,
+  "output_file": "knowledge_documents.jsonl",
+  "persona_rule": "stark_persona.json is intentionally excluded from the factual retrieval index. Load it separately as assistant behaviour configuration."
+}

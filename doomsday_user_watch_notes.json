@@ -1,0 +1,387 @@
+{
+  "dataset_name": "ASK STARK — Avengers: Doomsday User Watch Notes",
+  "version": "0.1.0",
+  "created_date": "2026-12-19",
+  "source_type": "user_firsthand_watch_recap",
+  "source_note": "Structured paraphrase of the user's Hindi-English spoken recap. This is a first-pass recollection, not an official screenplay. Low-confidence details are explicitly flagged for review.",
+  "movie": {
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "spoiler_level": "full_spoilers",
+    "verification_status": "user_recalled_from_viewing"
+  },
+  "glossary": [
+    {
+      "term": "Incursion",
+      "simple_meaning": "Two universes begin colliding/overlapping. If the collision completes, both can be destroyed."
+    },
+    {
+      "term": "Multiverse",
+      "simple_meaning": "The collection of different universes and realities."
+    },
+    {
+      "term": "Variant",
+      "simple_meaning": "A different version of the same person from another universe or timeline."
+    },
+    {
+      "term": "Stasis",
+      "simple_meaning": "A state in which someone is suspended or held still, rather than necessarily being killed."
+    },
+    {
+      "term": "Odin Force",
+      "simple_meaning": "A powerful divine force associated with Odin; the recap says Thor receives it as a power boost. Exact scene wording needs checking."
+    },
+    {
+      "term": "God Emperor Doom",
+      "simple_meaning": "The title/status Doom assumes after creating and ruling a new world."
+    },
+    {
+      "term": "Battleworld",
+      "simple_meaning": "A world assembled from pieces of different realities in the Secret Wars storyline."
+    }
+  ],
+  "scene_notes": [
+    {
+      "id": "DD-USER-001",
+      "beat": "Opening incursion and Spider-Man universe",
+      "characters": [
+        "Deadpool",
+        "Wolverine",
+        "Tobey Maguire's Spider-Man",
+        "Magneto"
+      ],
+      "recollection": "The X-Men world's Earth is on a collision course with the Spider-Man world. Deadpool and Wolverine carry an antimatter bomb across; Spider-Man disarms it, but Magneto reactivates it and the Spider-Man world is destroyed.",
+      "consequence": "Shows that incursions can destroy entire worlds.",
+      "confidence": "medium",
+      "verify": [
+        "Exact bomb sequence",
+        "Whether the bomb or the incursion destroys the world",
+        "Earth designations"
+      ]
+    },
+    {
+      "id": "DD-USER-002",
+      "beat": "Steve and Peggy arrive in another reality",
+      "characters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "James",
+        "Loki"
+      ],
+      "recollection": "Loki sends Steve, Peggy and their son James through a portal into another reality. Their arrival in the Fantastic Four's world is connected to a disruption in Doom's experiment.",
+      "consequence": "The event is connected to the tragedy behind Doom's motivation.",
+      "confidence": "medium",
+      "verify": [
+        "Who sends them through the portal",
+        "Exact time gap",
+        "Causal link to Doom's experiment"
+      ]
+    },
+    {
+      "id": "DD-USER-003",
+      "beat": "Doom and Reed's anti-incursion plan",
+      "characters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Fantastic Four"
+      ],
+      "recollection": "Doom initially works with Reed Richards on a plan to stop three universes from colliding. It involves plasma-beam or cannon systems on the three planets, firing toward a point in space to push the planets apart.",
+      "consequence": "Creates the apparent shared mission that brings heroes together.",
+      "confidence": "medium",
+      "verify": [
+        "Exact device name",
+        "How the mechanism works",
+        "Number and placement of devices"
+      ]
+    },
+    {
+      "id": "DD-USER-004",
+      "beat": "Hero alliance",
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "X-Men",
+        "Fantastic Four"
+      ],
+      "recollection": "The Avengers, New Avengers, X-Men and Fantastic Four cooperate and split into teams to carry out the plan across the worlds.",
+      "consequence": "Establishes the crossover alliance.",
+      "confidence": "high",
+      "verify": [
+        "Exact roster",
+        "Which team visits each Earth"
+      ]
+    },
+    {
+      "id": "DD-USER-005",
+      "beat": "Loki's multiversal tree and missing heart",
+      "characters": [
+        "Thor",
+        "Loki",
+        "Mobius"
+      ],
+      "recollection": "Mobius sends Thor a memory file or record connected to Loki. The heroes learn Loki became a multiversal tree with branches representing realities. The heart of the tree was stolen, leaving only three universes in danger of colliding.",
+      "consequence": "Connects the incursions to Loki and a missing source of power.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact name used for the tree's heart",
+        "Who stole it",
+        "Whether only three universes remain"
+      ]
+    },
+    {
+      "id": "DD-USER-006",
+      "beat": "Doom is exposed",
+      "characters": [
+        "Victor von Doom",
+        "Thor",
+        "Mobius"
+      ],
+      "recollection": "A final memory or record points toward Doom, and the heroes discover he is responsible for causing or manipulating the incursions.",
+      "consequence": "The apparent ally becomes the antagonist.",
+      "confidence": "medium",
+      "verify": [
+        "Exact evidence",
+        "Whether Doom initiated or manipulated the incursions"
+      ]
+    },
+    {
+      "id": "DD-USER-007",
+      "beat": "Doom redirects the beams",
+      "characters": [
+        "Doom",
+        "Scott Lang / Ant-Man"
+      ],
+      "recollection": "Doom redirects the beams so the remaining planets collide. Scott Lang pulls or disconnects a component in one beam and dies; the heroes disable another beam too.",
+      "consequence": "Reveals Doom's deception and costs the heroes a member.",
+      "confidence": "medium",
+      "verify": [
+        "Exact beam mechanism",
+        "Scott's precise action and death",
+        "Who disables the other beam"
+      ]
+    },
+    {
+      "id": "DD-USER-008",
+      "beat": "Doom's family tragedy and motive",
+      "characters": [
+        "Doom",
+        "Steve Rogers",
+        "Peggy Carter",
+        "Doom's family"
+      ],
+      "recollection": "Steve's return to the past to live with Peggy causes a space-time disturbance connected to Doom's experiment and the deaths of Doom's wife and child. Doom sees the multiverse as a disease or abomination and wants to replace it with one universe.",
+      "consequence": "Explains Doom's motive through grief and blame.",
+      "confidence": "medium",
+      "verify": [
+        "Exact causal chain",
+        "Names of Doom's family",
+        "Doom's exact stated philosophy"
+      ]
+    },
+    {
+      "id": "DD-USER-009",
+      "beat": "Heroes are suspended",
+      "characters": [
+        "Doom",
+        "Captured heroes"
+      ],
+      "recollection": "Doom has not killed all the heroes; he has magically suspended or paused them in time.",
+      "consequence": "Leaves open the possibility that captured heroes can return.",
+      "confidence": "medium",
+      "verify": [
+        "Which heroes",
+        "Whether this is time-stop, stasis or another spell"
+      ]
+    },
+    {
+      "id": "DD-USER-010",
+      "beat": "Thor calls on Odin",
+      "characters": [
+        "Thor",
+        "Odin"
+      ],
+      "recollection": "Thor asks Odin for power for the final fight. Odin responds and grants him the Odin Force, greatly increasing Thor's power.",
+      "consequence": "Thor receives a major power boost.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact dialogue",
+        "Whether the film explicitly calls it the Odin Force"
+      ]
+    },
+    {
+      "id": "DD-USER-011",
+      "beat": "Steve wields Mjolnir",
+      "characters": [
+        "Steve Rogers",
+        "Thor",
+        "Sam Wilson"
+      ],
+      "recollection": "Steve Rogers uses Mjolnir, Thor's hammer. Thor has Stormbreaker. Mjolnir is the name of the hammer Steve is wielding in this sequence.",
+      "consequence": "Steve and Thor fight with their respective weapons.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact moment Steve takes Mjolnir",
+        "Whether Thor uses Stormbreaker throughout the same sequence"
+      ]
+    },
+    {
+      "id": "DD-USER-012",
+      "beat": "Magneto helps amplify Shang-Chi's rings",
+      "characters": [
+        "Magneto",
+        "Shang-Chi"
+      ],
+      "recollection": "Magneto boosts Shang-Chi's power so Shang-Chi can enlarge the Ten Rings. Shang-Chi makes the rings much larger and uses them in an attempt to stop the colliding worlds.",
+      "consequence": "The heroes combine their powers to resist the incursion.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact visual mechanism of Magneto's assistance",
+        "Whether the film gives a technical explanation"
+      ]
+    },
+    {
+      "id": "DD-USER-013",
+      "beat": "Bob accesses immense power",
+      "characters": [
+        "Bob / Sentry",
+        "An X-Men character"
+      ],
+      "recollection": "Bob, who seems gentle but has an extremely powerful other side, receives help from an X-Men character and accesses his full power to help prevent the worlds from colliding.",
+      "consequence": "The heroes briefly gain a chance to stop the collision.",
+      "confidence": "low",
+      "verify": [
+        "Which X-Men character helps him",
+        "What action Bob performs"
+      ]
+    },
+    {
+      "id": "DD-USER-014",
+      "beat": "Doom defeats Thor and reveals his face",
+      "characters": [
+        "Thor",
+        "Doom"
+      ],
+      "recollection": "After receiving the Odin Force, Thor fights Doctor Doom, loses the battle and is killed/used as the sacrifice in Doom's plan. During the confrontation, Thor removes Doom's mask, sees a face resembling Tony Stark and says 'Stark'.",
+      "consequence": "Reveals Doom's resemblance to Tony Stark.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact line",
+        "Whether Thor says the name exactly",
+        "Exact order of the mask reveal and Thor's defeat"
+      ]
+    },
+    {
+      "id": "DD-USER-015",
+      "beat": "Doom's spell and sacrifice",
+      "characters": [
+        "Doom",
+        "Thor",
+        "James"
+      ],
+      "recollection": "Doom's spell allows him to create a new universe/world and become its god after the final two universes collapse. Thor is the sacrifice Doom uses to complete the process.",
+      "consequence": "Doom completes the process that creates his new reality.",
+      "confidence": "user_clarified",
+      "verify": [
+        "Exact spell requirements",
+        "Whether the film explains why Thor is the required sacrifice"
+      ]
+    },
+    {
+      "id": "DD-USER-016",
+      "beat": "God Emperor Doom creates a new world",
+      "characters": [
+        "God Emperor Doom",
+        "Reed Richards",
+        "Fantastic Four",
+        "Captured heroes"
+      ],
+      "recollection": "The final universes collapse and Doom creates a new world where he rules as God Emperor. People and heroes praise him as the creator of their new life; the Fantastic Four appear controlled or under a spell.",
+      "consequence": "Doom wins and establishes a new reality.",
+      "confidence": "high",
+      "verify": [
+        "Exact name of the new world",
+        "Which characters are controlled",
+        "Exact wording of the praise"
+      ]
+    },
+    {
+      "id": "DD-USER-017",
+      "beat": "Alternate Tony Stark is alive",
+      "characters": [
+        "Tony Stark variant"
+      ],
+      "recollection": "A pod marked Stark Enterprises crashes onto the new world. Inside, an alternate Tony Stark is lying down and opens his eyes. This Tony is a different multiversal person from Victor von Doom, despite sharing the same actor/face.",
+      "consequence": "Sets up a Tony Stark/Doom connection for the next story.",
+      "confidence": "high",
+      "verify": [
+        "Exact logo wording",
+        "Whether the pod is a capsule or spacecraft",
+        "Whether he is explicitly identified as a variant"
+      ]
+    },
+    {
+      "id": "DD-USER-018",
+      "beat": "Credits message",
+      "characters": [
+        "God Emperor Doom"
+      ],
+      "recollection": "A message says God Emperor Doom will return.",
+      "consequence": "Teases the next film.",
+      "confidence": "high",
+      "verify": [
+        "Exact wording and whether Secret Wars is named"
+      ]
+    },
+    {
+      "id": "DD-USER-019",
+      "beat": "Red Hulks riding dinosaurs",
+      "characters": [
+        "Red Hulk-like figures",
+        "Dinosaurs"
+      ],
+      "recollection": "An additional post-credits scene shows Red Hulk-like figures riding dinosaurs.",
+      "consequence": "Suggests unusual factions or regions on Doom's new world, potentially drawing on Battleworld, Greenland, Savage Land or Planet Hulk imagery.",
+      "confidence": "high_for_visual_low_for_interpretation",
+      "verify": [
+        "Whether this is Thaddeus Ross or other Red Hulk variants",
+        "Whether the dinosaur is Devil Dinosaur",
+        "Exact Battleworld domain"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "topic": "Three Earths then two remaining Earths",
+      "issue": "Keep the sequence as described; do not flatten into one simultaneous state.",
+      "status": "needs_scene_order_check"
+    },
+    {
+      "topic": "Shang-Chi/Magneto mechanism",
+      "issue": "The user clarifies that Magneto boosts Shang-Chi so he can enlarge the Ten Rings. The precise visual/technical mechanism remains unspecified.",
+      "status": "partially_clarified"
+    },
+    {
+      "topic": "Loki's tree heart",
+      "issue": "The user confirms that the heart was stolen. The identity of the thief and the exact terminology used in the film remain to be checked.",
+      "status": "partially_clarified"
+    }
+  ],
+  "training_guidance": {
+    "use_as": "firsthand user-recalled scene notes after human review",
+    "not_as": "unreviewed gold-standard answers",
+    "next_step": "Use the user's clarifications to update these scene notes. Before treating them as verified canon, cross-check exact scene wording and chronology against the film. The user's recollection remains the provenance for these entries.",
+    "copyright": "Keep paraphrases in original wording; do not add screenplay passages."
+  },
+  "revision_history": [
+    {
+      "revision": "0.1.1",
+      "date": "2026-12-19",
+      "changes": [
+        "User confirmed that Loki's tree heart was stolen.",
+        "User clarified that Magneto boosts Shang-Chi so he can enlarge the Ten Rings.",
+        "User confirmed that Steve uses Mjolnir, Thor's hammer.",
+        "User clarified the sequence: Thor receives the Odin Force, fights Doom, loses, and is used as Doom's sacrifice."
+      ]
+    }
+  ]
+}

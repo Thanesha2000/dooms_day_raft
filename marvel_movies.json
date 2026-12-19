@@ -1,0 +1,2514 @@
+{
+  "dataset_name": "ASK STARK — Marvel Movie Knowledge Base",
+  "dataset_version": "0.1.0",
+  "created_date": "2026-12-19",
+  "purpose": "Continuity-aware metadata foundation for a movie-focused Marvel RAG and RAFT project.",
+  "scope": {
+    "included": "Selected theatrical live-action and animated feature films based on Marvel Comics properties, with MCU as the primary collection.",
+    "excluded_for_now": [
+      "TV series and TV-only storylines",
+      "comic-book-only canon",
+      "novels and games",
+      "short films and one-shots",
+      "direct-to-video animated films",
+      "unreleased or unverified plot details"
+    ],
+    "important_rule": "A character name appearing in multiple films does not mean those films share continuity. Always retrieve by continuity_id and, where possible, character_version_id."
+  },
+  "continuities": [
+    {
+      "continuity_id": "mcu_main",
+      "name": "Marvel Cinematic Universe — main continuity",
+      "short_name": "MCU",
+      "scope": "Marvel Studios shared live-action film continuity",
+      "universe_id": "MCU-main",
+      "notes": "Core continuity for ASK STARK. Keep film canon distinct from comics and television-only material."
+    },
+    {
+      "continuity_id": "mcu_fantastic_four_828",
+      "name": "The Fantastic Four: First Steps continuity",
+      "short_name": "Earth-828",
+      "scope": "Retro-futuristic Fantastic Four film world",
+      "universe_id": "Earth-828",
+      "notes": "Store separately from the main MCU until a film explicitly establishes a connection."
+    },
+    {
+      "continuity_id": "fox_xmen",
+      "name": "Fox X-Men film continuity",
+      "short_name": "Fox X-Men",
+      "universe_id": "Earth-10005 (commonly associated; film continuity has timeline complexity)",
+      "notes": "Timeline is revised across films. Do not assume every event fits one simple linear chronology."
+    },
+    {
+      "continuity_id": "raimi_spiderman",
+      "name": "Sam Raimi Spider-Man film continuity",
+      "short_name": "Raimi Spider-Man",
+      "universe_id": "Separate Spider-Man film universe",
+      "notes": "Tobey Maguire's Peter Parker films. Keep separate from MCU Peter Parker except where crossover films explicitly connect them."
+    },
+    {
+      "continuity_id": "amazing_spiderman",
+      "name": "The Amazing Spider-Man film continuity",
+      "short_name": "Amazing Spider-Man",
+      "universe_id": "Separate Spider-Man film universe",
+      "notes": "Andrew Garfield's Peter Parker films. Keep separate from Raimi and MCU continuities except explicit crossovers."
+    },
+    {
+      "continuity_id": "sony_spumc",
+      "name": "Sony Spider-Man Universe",
+      "short_name": "Sony Spider-Man Universe",
+      "universe_id": "Sony Spider-Man Universe",
+      "notes": "Venom/Morbius/Madame Web/Kraven films. Do not automatically treat this as the MCU."
+    },
+    {
+      "continuity_id": "fox_fantastic_four",
+      "name": "20th Century Fox Fantastic Four films",
+      "short_name": "Fox Fantastic Four",
+      "universe_id": "Separate Fantastic Four film continuity",
+      "notes": "2005–2007 films and the 2015 reboot are separate versions; do not merge their casts or events."
+    },
+    {
+      "continuity_id": "blade_films",
+      "name": "Blade film continuity",
+      "short_name": "Blade",
+      "universe_id": "Blade film continuity",
+      "notes": "New Line Cinema Blade trilogy; distinct from the MCU Blade project."
+    },
+    {
+      "continuity_id": "ghost_rider_films",
+      "name": "Ghost Rider film continuity",
+      "short_name": "Ghost Rider",
+      "universe_id": "Ghost Rider film continuity",
+      "notes": "Nicolas Cage films; do not merge automatically with MCU."
+    },
+    {
+      "continuity_id": "standalone_marvel",
+      "name": "Other standalone Marvel adaptations",
+      "short_name": "Standalone Marvel",
+      "universe_id": "Varies by film",
+      "notes": "Use individual continuity IDs if these films later need detailed character/event retrieval."
+    },
+    {
+      "continuity_id": "spiderverse_animation",
+      "name": "Spider-Verse animated film continuity",
+      "short_name": "Spider-Verse",
+      "universe_id": "Earth-1610B / multiverse setting (film-specific labels)",
+      "notes": "Animated continuity; keep distinct from live-action Spider-Man films."
+    },
+    {
+      "continuity_id": "big_hero_6",
+      "name": "Big Hero 6 animated film continuity",
+      "short_name": "Big Hero 6",
+      "universe_id": "Standalone animated continuity",
+      "notes": "Marvel-origin characters adapted by Walt Disney Animation Studios; not MCU."
+    }
+  ],
+  "films": [
+    {
+      "film_id": "film_001",
+      "title": "Iron Man",
+      "release_year": 2008,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Pepper Potts",
+        "James Rhodes",
+        "Obadiah Stane"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_002",
+      "title": "The Incredible Hulk",
+      "release_year": 2008,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Bruce Banner",
+        "Betty Ross",
+        "Emil Blonsky"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_003",
+      "title": "Iron Man 2",
+      "release_year": 2010,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Pepper Potts",
+        "James Rhodes",
+        "Natasha Romanoff",
+        "Ivan Vanko"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_004",
+      "title": "Thor",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Thor",
+        "Loki",
+        "Jane Foster",
+        "Odin"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_005",
+      "title": "Captain America: The First Avenger",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "Bucky Barnes",
+        "Red Skull"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_006",
+      "title": "The Avengers",
+      "release_year": 2012,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 1,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Thor",
+        "Bruce Banner",
+        "Natasha Romanoff",
+        "Clint Barton",
+        "Loki"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_007",
+      "title": "Iron Man 3",
+      "release_year": 2013,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Pepper Potts",
+        "James Rhodes",
+        "Aldrich Killian"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_008",
+      "title": "Thor: The Dark World",
+      "release_year": 2013,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Thor",
+        "Loki",
+        "Jane Foster",
+        "Malekith"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_009",
+      "title": "Captain America: The Winter Soldier",
+      "release_year": 2014,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Steve Rogers",
+        "Natasha Romanoff",
+        "Sam Wilson",
+        "Bucky Barnes",
+        "Alexander Pierce"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_010",
+      "title": "Guardians of the Galaxy",
+      "release_year": 2014,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Quill",
+        "Gamora",
+        "Drax",
+        "Rocket",
+        "Groot",
+        "Ronan"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_011",
+      "title": "Avengers: Age of Ultron",
+      "release_year": 2015,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Thor",
+        "Bruce Banner",
+        "Natasha Romanoff",
+        "Clint Barton",
+        "Wanda Maximoff",
+        "Vision",
+        "Ultron"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_012",
+      "title": "Ant-Man",
+      "release_year": 2015,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 2,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Scott Lang",
+        "Hope van Dyne",
+        "Hank Pym",
+        "Darren Cross"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_013",
+      "title": "Captain America: Civil War",
+      "release_year": 2016,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Steve Rogers",
+        "Tony Stark",
+        "Bucky Barnes",
+        "Sam Wilson",
+        "Natasha Romanoff",
+        "T'Challa",
+        "Peter Parker"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_014",
+      "title": "Doctor Strange",
+      "release_year": 2016,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Stephen Strange",
+        "Christine Palmer",
+        "Wong",
+        "Mordo",
+        "The Ancient One"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_015",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Quill",
+        "Gamora",
+        "Drax",
+        "Rocket",
+        "Groot",
+        "Nebula",
+        "Yondu",
+        "Ego"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_016",
+      "title": "Spider-Man: Homecoming",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Parker",
+        "Tony Stark",
+        "Adrian Toomes",
+        "Ned Leeds",
+        "Michelle Jones"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony/Columbia Pictures and Marvel Studios co-production; included in MCU continuity.",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list",
+        "thewrap_mcu_spiderman_rights_context"
+      ]
+    },
+    {
+      "film_id": "film_017",
+      "title": "Thor: Ragnarok",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Thor",
+        "Loki",
+        "Bruce Banner",
+        "Valkyrie",
+        "Hela",
+        "Heimdall"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_018",
+      "title": "Black Panther",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "T'Challa",
+        "Shuri",
+        "Nakia",
+        "Okoye",
+        "Erik Killmonger"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_019",
+      "title": "Avengers: Infinity War",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Thor",
+        "Thanos",
+        "Doctor Strange",
+        "Peter Parker",
+        "Wanda Maximoff",
+        "Vision",
+        "Guardians of the Galaxy"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_020",
+      "title": "Ant-Man and the Wasp",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Scott Lang",
+        "Hope van Dyne",
+        "Hank Pym",
+        "Janet van Dyne",
+        "Ghost"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_021",
+      "title": "Captain Marvel",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Carol Danvers",
+        "Nick Fury",
+        "Talos",
+        "Yon-Rogg",
+        "Maria Rambeau"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_022",
+      "title": "Avengers: Endgame",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Thor",
+        "Bruce Banner",
+        "Natasha Romanoff",
+        "Clint Barton",
+        "Thanos"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_023",
+      "title": "Spider-Man: Far From Home",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 3,
+      "mcu_saga": "The Infinity Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Parker",
+        "Mysterio",
+        "MJ",
+        "Nick Fury"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony/Columbia Pictures and Marvel Studios co-production; included in MCU continuity.",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list",
+        "thewrap_mcu_spiderman_rights_context"
+      ]
+    },
+    {
+      "film_id": "film_024",
+      "title": "Black Widow",
+      "release_year": 2021,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Natasha Romanoff",
+        "Yelena Belova",
+        "Alexei Shostakov",
+        "Melina Vostokoff",
+        "Taskmaster"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_025",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "release_year": 2021,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Shang-Chi",
+        "Katy",
+        "Xu Wenwu",
+        "Xialing"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_026",
+      "title": "Eternals",
+      "release_year": 2021,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Sersi",
+        "Ikaris",
+        "Thena",
+        "Kingo",
+        "Phastos",
+        "Ajak"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_027",
+      "title": "Spider-Man: No Way Home",
+      "release_year": 2021,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Parker",
+        "Doctor Strange",
+        "Green Goblin",
+        "Doctor Octopus",
+        "Electro"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony/Columbia Pictures and Marvel Studios co-production; included in MCU continuity.",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list",
+        "thewrap_mcu_spiderman_rights_context"
+      ]
+    },
+    {
+      "film_id": "film_028",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "release_year": 2022,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Stephen Strange",
+        "Wanda Maximoff",
+        "America Chavez",
+        "Wong"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_029",
+      "title": "Thor: Love and Thunder",
+      "release_year": 2022,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Thor",
+        "Jane Foster",
+        "Valkyrie",
+        "Gorr"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_030",
+      "title": "Black Panther: Wakanda Forever",
+      "release_year": 2022,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 4,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Shuri",
+        "Okoye",
+        "Nakia",
+        "Namor",
+        "Riri Williams"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_031",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "release_year": 2023,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Scott Lang",
+        "Hope van Dyne",
+        "Cassie Lang",
+        "Kang"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_032",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "release_year": 2023,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Peter Quill",
+        "Rocket",
+        "Nebula",
+        "Drax",
+        "Mantis",
+        "Adam Warlock",
+        "High Evolutionary"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_033",
+      "title": "The Marvels",
+      "release_year": 2023,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Carol Danvers",
+        "Monica Rambeau",
+        "Kamala Khan",
+        "Dar-Benn"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_034",
+      "title": "Deadpool & Wolverine",
+      "release_year": 2024,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Wade Wilson",
+        "Logan",
+        "Cassandra Nova",
+        "Mr. Paradox"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_035",
+      "title": "Captain America: Brave New World",
+      "release_year": 2025,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Sam Wilson",
+        "Joaquin Torres",
+        "Thaddeus Ross",
+        "Samuel Sterns"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_036",
+      "title": "Thunderbolts*",
+      "release_year": 2025,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 5,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Yelena Belova",
+        "Bucky Barnes",
+        "Red Guardian",
+        "John Walker",
+        "Ghost",
+        "Taskmaster",
+        "Bob"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_037",
+      "title": "The Fantastic Four: First Steps",
+      "release_year": 2025,
+      "continuity_id": "mcu_fantastic_four_828",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 6,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "separate_world_with_multiverse_relevance",
+      "primary_characters": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Galactus",
+        "Silver Surfer"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_038",
+      "title": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "studio_or_primary_production_label": "Marvel Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": 6,
+      "mcu_saga": "The Multiverse Saga",
+      "canon_status": "MCU_film",
+      "primary_characters": [
+        "Victor von Doom",
+        "Avengers",
+        "Fantastic Four",
+        "X-Men"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Released according to the current Disney+ guide. Do not populate plot facts from pre-release leaks; add scene-level notes only after direct verification.",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "film_id": "film_039",
+      "title": "X-Men",
+      "release_year": 2000,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Professor X",
+        "Magneto",
+        "Wolverine",
+        "Cyclops",
+        "Jean Grey",
+        "Storm"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_040",
+      "title": "X2",
+      "release_year": 2003,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Professor X",
+        "Magneto",
+        "Wolverine",
+        "Jean Grey",
+        "Nightcrawler"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_041",
+      "title": "X-Men: The Last Stand",
+      "release_year": 2006,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wolverine",
+        "Professor X",
+        "Magneto",
+        "Jean Grey",
+        "Storm"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_042",
+      "title": "X-Men Origins: Wolverine",
+      "release_year": 2009,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wolverine",
+        "Victor Creed",
+        "Deadpool"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_043",
+      "title": "X-Men: First Class",
+      "release_year": 2011,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Charles Xavier",
+        "Erik Lehnsherr",
+        "Mystique",
+        "Hank McCoy"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_044",
+      "title": "The Wolverine",
+      "release_year": 2013,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wolverine",
+        "Yukio",
+        "Viper"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_045",
+      "title": "X-Men: Days of Future Past",
+      "release_year": 2014,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wolverine",
+        "Charles Xavier",
+        "Erik Lehnsherr",
+        "Mystique"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_046",
+      "title": "Deadpool",
+      "release_year": 2016,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wade Wilson",
+        "Vanessa",
+        "Ajax",
+        "Colossus"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_047",
+      "title": "X-Men: Apocalypse",
+      "release_year": 2016,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Apocalypse",
+        "Charles Xavier",
+        "Erik Lehnsherr",
+        "Mystique",
+        "Jean Grey"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_048",
+      "title": "Logan",
+      "release_year": 2017,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Logan",
+        "Charles Xavier",
+        "Laura"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_049",
+      "title": "Deadpool 2",
+      "release_year": 2018,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Wade Wilson",
+        "Cable",
+        "Domino",
+        "Russell"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_050",
+      "title": "Dark Phoenix",
+      "release_year": 2019,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Jean Grey",
+        "Charles Xavier",
+        "Erik Lehnsherr",
+        "Mystique"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_051",
+      "title": "The New Mutants",
+      "release_year": 2020,
+      "continuity_id": "fox_xmen",
+      "studio_or_primary_production_label": "20th Century Fox / 20th Century Studios",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Dani Moonstar",
+        "Rahne Sinclair",
+        "Illyana Rasputin",
+        "Sam Guthrie",
+        "Roberto da Costa"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Fox X-Men continuity; timeline and continuity details require film-level verification.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_052",
+      "title": "Spider-Man",
+      "release_year": 2002,
+      "continuity_id": "raimi_spiderman",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Peter Parker",
+        "Mary Jane Watson",
+        "Norman Osborn"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_053",
+      "title": "Spider-Man 2",
+      "release_year": 2004,
+      "continuity_id": "raimi_spiderman",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Peter Parker",
+        "Mary Jane Watson",
+        "Otto Octavius"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_054",
+      "title": "Spider-Man 3",
+      "release_year": 2007,
+      "continuity_id": "raimi_spiderman",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Peter Parker",
+        "Mary Jane Watson",
+        "Harry Osborn",
+        "Eddie Brock"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_055",
+      "title": "The Amazing Spider-Man",
+      "release_year": 2012,
+      "continuity_id": "amazing_spiderman",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Peter Parker",
+        "Gwen Stacy",
+        "Curt Connors"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_056",
+      "title": "The Amazing Spider-Man 2",
+      "release_year": 2014,
+      "continuity_id": "amazing_spiderman",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Peter Parker",
+        "Gwen Stacy",
+        "Harry Osborn",
+        "Electro"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_057",
+      "title": "Venom",
+      "release_year": 2018,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Eddie Brock",
+        "Venom",
+        "Carlton Drake"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_058",
+      "title": "Venom: Let There Be Carnage",
+      "release_year": 2021,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Eddie Brock",
+        "Venom",
+        "Cletus Kasady"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_059",
+      "title": "Morbius",
+      "release_year": 2022,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Michael Morbius",
+        "Milo"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_060",
+      "title": "Madame Web",
+      "release_year": 2024,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Cassandra Webb",
+        "Julia Cornwall",
+        "Anya Corazon",
+        "Mattie Franklin"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_061",
+      "title": "Venom: The Last Dance",
+      "release_year": 2024,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Eddie Brock",
+        "Venom",
+        "Knull"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_062",
+      "title": "Kraven the Hunter",
+      "release_year": 2024,
+      "continuity_id": "sony_spumc",
+      "studio_or_primary_production_label": "Columbia Pictures / Sony Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Sergei Kravinoff",
+        "Dmitri Kravinoff",
+        "The Foreigner"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "Sony-produced Spider-Man-related universe. Do not assume MCU continuity.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_063",
+      "title": "Fantastic Four",
+      "release_year": 2005,
+      "continuity_id": "fox_fantastic_four",
+      "studio_or_primary_production_label": "20th Century Fox",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Victor von Doom"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "There are multiple unrelated film versions with the same title; use release year and continuity_id to disambiguate.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_064",
+      "title": "Fantastic Four: Rise of the Silver Surfer",
+      "release_year": 2007,
+      "continuity_id": "fox_fantastic_four",
+      "studio_or_primary_production_label": "20th Century Fox",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Silver Surfer",
+        "Galactus"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "There are multiple unrelated film versions with the same title; use release year and continuity_id to disambiguate.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_065",
+      "title": "Fantastic Four",
+      "release_year": 2015,
+      "continuity_id": "fox_fantastic_four",
+      "studio_or_primary_production_label": "20th Century Fox",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Victor von Doom"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "There are multiple unrelated film versions with the same title; use release year and continuity_id to disambiguate.",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_066",
+      "title": "Blade",
+      "release_year": 1998,
+      "continuity_id": "blade_films",
+      "studio_or_primary_production_label": "New Line Cinema",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Blade",
+        "Deacon Frost"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_067",
+      "title": "Blade II",
+      "release_year": 2002,
+      "continuity_id": "blade_films",
+      "studio_or_primary_production_label": "New Line Cinema",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Blade",
+        "Whistler",
+        "Reinhardt"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_068",
+      "title": "Blade: Trinity",
+      "release_year": 2004,
+      "continuity_id": "blade_films",
+      "studio_or_primary_production_label": "New Line Cinema",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Blade",
+        "Abigail Whistler",
+        "Hannibal King",
+        "Dracula"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_069",
+      "title": "Ghost Rider",
+      "release_year": 2007,
+      "continuity_id": "ghost_rider_films",
+      "studio_or_primary_production_label": "Columbia Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Johnny Blaze",
+        "Roxanne Simpson",
+        "Blackheart"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_070",
+      "title": "Ghost Rider: Spirit of Vengeance",
+      "release_year": 2011,
+      "continuity_id": "ghost_rider_films",
+      "studio_or_primary_production_label": "Columbia Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Johnny Blaze",
+        "Nadya",
+        "Danny Ketch",
+        "Roarke"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_071",
+      "title": "Howard the Duck",
+      "release_year": 1986,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "Lucasfilm",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Howard the Duck",
+        "Beverly Switzler"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_072",
+      "title": "Daredevil",
+      "release_year": 2003,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "20th Century Fox",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Matt Murdock",
+        "Elektra Natchios",
+        "Bullseye"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_073",
+      "title": "Hulk",
+      "release_year": 2003,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "Universal Pictures",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Bruce Banner",
+        "Betty Ross",
+        "Abomination"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_074",
+      "title": "The Punisher",
+      "release_year": 2004,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "Artisan Entertainment",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Frank Castle",
+        "Howard Saint"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_075",
+      "title": "Elektra",
+      "release_year": 2005,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "20th Century Fox",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Elektra Natchios",
+        "Stick",
+        "Kirigi"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_076",
+      "title": "Punisher: War Zone",
+      "release_year": 2008,
+      "continuity_id": "standalone_marvel",
+      "studio_or_primary_production_label": "Lionsgate",
+      "format": "theatrical_feature",
+      "category": "live_action",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Frank Castle",
+        "Jigsaw"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_077",
+      "title": "Big Hero 6",
+      "release_year": 2014,
+      "continuity_id": "big_hero_6",
+      "studio_or_primary_production_label": "Walt Disney Animation Studios",
+      "format": "theatrical_feature",
+      "category": "animated",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Hiro Hamada",
+        "Baymax",
+        "Go Go Tomago",
+        "Wasabi",
+        "Honey Lemon",
+        "Fred"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_078",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "release_year": 2018,
+      "continuity_id": "spiderverse_animation",
+      "studio_or_primary_production_label": "Sony Pictures Animation",
+      "format": "theatrical_feature",
+      "category": "animated",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Miles Morales",
+        "Peter B. Parker",
+        "Gwen Stacy",
+        "Kingpin"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    },
+    {
+      "film_id": "film_079",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "release_year": 2023,
+      "continuity_id": "spiderverse_animation",
+      "studio_or_primary_production_label": "Sony Pictures Animation",
+      "format": "theatrical_feature",
+      "category": "animated",
+      "release_status": "released",
+      "mcu_phase": null,
+      "mcu_saga": null,
+      "canon_status": "separate_film_continuity",
+      "primary_characters": [
+        "Miles Morales",
+        "Gwen Stacy",
+        "Miguel O'Hara",
+        "Peter B. Parker"
+      ],
+      "short_description": null,
+      "in_universe_date": null,
+      "spoiler_level": "unknown_not_yet_scene_annotated",
+      "verification_status": "metadata_seed",
+      "notes": "",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    }
+  ],
+  "upcoming_projects": [
+    {
+      "title": "Avengers: Secret Wars",
+      "expected_release_year": 2027,
+      "continuity_id": "mcu_main",
+      "release_status": "upcoming",
+      "verification_status": "announced_schedule_snapshot",
+      "source_ids": [
+        "disneyplus_mcu_guide",
+        "wikipedia_mcu_film_list"
+      ]
+    },
+    {
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "expected_release_year": 2027,
+      "continuity_id": "spiderverse_animation",
+      "release_status": "upcoming",
+      "verification_status": "announced_schedule_snapshot",
+      "source_ids": [
+        "marvel_films_list_wikipedia"
+      ]
+    }
+  ],
+  "character_index_seed": [
+    {
+      "character_id": "tony_stark_mcu",
+      "canonical_name": "Tony Stark",
+      "aliases": [
+        "Iron Man"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": [
+        "Robert Downey Jr."
+      ],
+      "film_ids": [
+        "film_001",
+        "film_003",
+        "film_006",
+        "film_007",
+        "film_011",
+        "film_013",
+        "film_016",
+        "film_019",
+        "film_022"
+      ],
+      "profile_status": "index_seed_only"
+    },
+    {
+      "character_id": "peter_parker_mcu",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": [
+        "Tom Holland"
+      ],
+      "film_ids": [
+        "film_013",
+        "film_016",
+        "film_019",
+        "film_023",
+        "film_027",
+        "film_052",
+        "film_053",
+        "film_054",
+        "film_055",
+        "film_056"
+      ],
+      "profile_status": "index_seed_only"
+    },
+    {
+      "character_id": "peter_parker_raimi",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "raimi_spiderman",
+      "portrayed_by": [
+        "Tobey Maguire"
+      ],
+      "film_ids": [
+        "film_052",
+        "film_053",
+        "film_054"
+      ],
+      "profile_status": "index_seed_only"
+    },
+    {
+      "character_id": "peter_parker_amazing",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "amazing_spiderman",
+      "portrayed_by": [
+        "Andrew Garfield"
+      ],
+      "film_ids": [
+        "film_055",
+        "film_056"
+      ],
+      "profile_status": "index_seed_only"
+    },
+    {
+      "character_id": "wade_wilson_fox",
+      "canonical_name": "Wade Wilson",
+      "aliases": [
+        "Deadpool"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": [
+        "Ryan Reynolds"
+      ],
+      "film_ids": [
+        "film_046",
+        "film_049"
+      ],
+      "profile_status": "index_seed_only"
+    },
+    {
+      "character_id": "logan_fox",
+      "canonical_name": "Logan",
+      "aliases": [
+        "Wolverine"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": [
+        "Hugh Jackman"
+      ],
+      "film_ids": [
+        "film_039",
+        "film_040",
+        "film_041",
+        "film_042",
+        "film_044",
+        "film_045",
+        "film_048"
+      ],
+      "profile_status": "index_seed_only"
+    }
+  ],
+  "data_quality_rules": [
+    "Do not infer a film's plot summary from its title or franchise.",
+    "Do not merge character versions across continuities.",
+    "Keep release order and in-universe chronology as separate fields.",
+    "Use verified film observations for scene-level facts; mark reported claims and fan theories separately.",
+    "Store source provenance for every factual claim added later.",
+    "Do not use copyrighted screenplay dialogue or long verbatim plot retellings as training targets.",
+    "The character_index_seed is an index scaffold, not a complete character biography."
+  ],
+  "sources": [
+    {
+      "source_id": "disneyplus_mcu_guide",
+      "title": "How to Watch the Marvel Movies in Release Date Order on Disney+",
+      "publisher": "Disney+",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "source_type": "official_studio_platform_guide",
+      "used_for": "MCU release-order catalogue, phase and saga grouping, selected film descriptions",
+      "reliability": "high_for_disney_plus_mcu_catalogue",
+      "limitations": "The guide's scope is Marvel Studios/Disney+ MCU catalogue; it does not enumerate every Sony-distributed MCU co-production or every Marvel Comics adaptation."
+    },
+    {
+      "source_id": "wikipedia_mcu_film_list",
+      "title": "List of Marvel Cinematic Universe films",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+      "source_type": "tertiary_reference",
+      "used_for": "Cross-checking MCU film titles, dates, phases and production context",
+      "reliability": "medium_reference_only",
+      "limitations": "Community-edited; verify important facts against official studio sources."
+    },
+    {
+      "source_id": "marvel_films_list_wikipedia",
+      "title": "List of films based on Marvel Comics publications",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications",
+      "source_type": "tertiary_reference",
+      "used_for": "Identifying theatrical live-action and animated Marvel adaptations outside the MCU",
+      "reliability": "medium_reference_only",
+      "limitations": "Broad list includes theatrical, animated, television and short-form works; this dataset filters to selected theatrical feature films. Check rights and continuity separately."
+    },
+    {
+      "source_id": "thewrap_mcu_spiderman_rights_context",
+      "title": "Marvel movies in order: How to watch the MCU",
+      "publisher": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/movies/marvel-movies-in-order-how-to-watch/",
+      "source_type": "editorial_reference",
+      "used_for": "Context on Sony/Columbia Pictures distribution and Marvel Studios co-production of MCU Spider-Man films",
+      "reliability": "medium_reference_only",
+      "limitations": "Editorial source; use official credits and studio sources for final production metadata."
+    }
+  ],
+  "known_gaps": [
+    "This is a metadata foundation, not a complete plot/scene knowledge base.",
+    "Some theatrical adaptations and older releases are intentionally omitted from this first pass and can be added in later versions.",
+    "Release-date and production metadata should be verified against official credits before publication.",
+    "MCU phase and saga labels are not applicable to non-MCU films."
+  ]
+}

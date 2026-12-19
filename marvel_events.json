@@ -1,0 +1,1247 @@
+{
+  "dataset_name": "ASK STARK — Marvel Movie Events and Timeline",
+  "dataset_version": "0.1.0",
+  "created_date": "2026-12-19",
+  "purpose": "Event-level knowledge base for movie chronology, character histories, continuity-aware retrieval and RAFT examples.",
+  "scope": {
+    "primary": "MCU theatrical films, plus selected multiverse-connected Marvel film continuities.",
+    "chronology_policy": "Release order and in-universe chronology are separate. This initial version records film narrative order and release year; it does not claim a definitive cross-film chronological timeline.",
+    "continuity_policy": "Never place events from different film universes on one timeline unless a film explicitly connects them.",
+    "source_policy": "MCU film events are broad film-based summaries; Doomsday entries are user-recalled notes and must retain their provisional status until independently checked."
+  },
+  "event_records": [
+    {
+      "event_id": "MCU-E001",
+      "film": "Iron Man",
+      "release_year": 2008,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Tony Stark is captured and builds the first Iron Man armor",
+      "characters": [
+        "Tony Stark",
+        "Yinsen",
+        "Obadiah Stane"
+      ],
+      "event_summary": "After being captured, Tony Stark builds an armored suit to escape and later decides to use his technology as Iron Man.",
+      "consequence": "Marks Tony's transformation from weapons manufacturer to superhero.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "mcu_character_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E002",
+      "film": "Iron Man",
+      "release_year": 2008,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "Tony publicly identifies himself as Iron Man",
+      "characters": [
+        "Tony Stark"
+      ],
+      "event_summary": "Tony rejects the prepared cover story and publicly claims the Iron Man identity.",
+      "consequence": "Makes Iron Man a public figure and changes the world's understanding of superheroes.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E003",
+      "film": "The Incredible Hulk",
+      "release_year": 2008,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Bruce Banner is pursued while seeking a cure",
+      "characters": [
+        "Bruce Banner",
+        "Betty Ross",
+        "Emil Blonsky"
+      ],
+      "event_summary": "Bruce attempts to manage or reverse his Hulk condition while being pursued by military forces.",
+      "consequence": "Establishes Hulk as a dangerous and difficult-to-control presence in the emerging MCU.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E004",
+      "film": "Iron Man 2",
+      "release_year": 2010,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Tony faces pressure over Iron Man technology",
+      "characters": [
+        "Tony Stark",
+        "James Rhodes",
+        "Natasha Romanoff",
+        "Ivan Vanko"
+      ],
+      "event_summary": "Tony faces government pressure, health concerns and a new adversary who targets his technology and legacy.",
+      "consequence": "Expands the consequences of Tony's public identity and introduces more of the wider superhero network.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E005",
+      "film": "Thor",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Thor is banished to Earth",
+      "characters": [
+        "Thor",
+        "Odin",
+        "Loki",
+        "Jane Foster"
+      ],
+      "event_summary": "After acting recklessly, Thor is stripped of his power and sent to Earth, where he learns humility.",
+      "consequence": "Begins Thor's character development and exposes the conflict within the Asgardian royal family.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E006",
+      "film": "Thor",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "Loki learns the truth about his origins",
+      "characters": [
+        "Loki",
+        "Odin",
+        "Thor"
+      ],
+      "event_summary": "Loki discovers information about his heritage that deepens his resentment and conflict with Asgard.",
+      "consequence": "Sets up Loki's antagonistic role in later MCU events.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E007",
+      "film": "Captain America: The First Avenger",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Steve Rogers becomes Captain America",
+      "characters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "Abraham Erskine",
+        "Bucky Barnes"
+      ],
+      "event_summary": "Steve receives the Super-Soldier treatment and becomes a physically enhanced soldier during World War II.",
+      "consequence": "Creates Captain America and begins the story of his long separation from his original era.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E008",
+      "film": "Captain America: The First Avenger",
+      "release_year": 2011,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "Steve is lost in the Arctic",
+      "characters": [
+        "Steve Rogers",
+        "Peggy Carter"
+      ],
+      "event_summary": "Steve sacrifices himself to stop a catastrophic attack and is lost in the Arctic, where he remains frozen for decades.",
+      "consequence": "Connects the World War II era to the modern Avengers era.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E009",
+      "film": "The Avengers",
+      "release_year": 2012,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Loki brings the Avengers together",
+      "characters": [
+        "Loki",
+        "Nick Fury",
+        "Tony Stark",
+        "Steve Rogers",
+        "Thor",
+        "Bruce Banner",
+        "Natasha Romanoff",
+        "Clint Barton"
+      ],
+      "event_summary": "Loki's threat leads Nick Fury to assemble a team of extraordinary individuals.",
+      "consequence": "The Avengers form as a team for the first time in the MCU films.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E010",
+      "film": "The Avengers",
+      "release_year": 2012,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "The Battle of New York",
+      "characters": [
+        "Avengers",
+        "Loki",
+        "Chitauri"
+      ],
+      "event_summary": "The Avengers fight to stop the Chitauri invasion of New York.",
+      "consequence": "Establishes the Avengers as a public team and has lasting consequences for Earth.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E011",
+      "film": "Iron Man 3",
+      "release_year": 2013,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Tony struggles with the aftermath of New York",
+      "characters": [
+        "Tony Stark",
+        "Pepper Potts",
+        "James Rhodes"
+      ],
+      "event_summary": "Tony experiences anxiety and overworks himself after the Battle of New York while investigating a new threat.",
+      "consequence": "Shows the psychological cost of the Avengers' first major battle.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E012",
+      "film": "Captain America: The Winter Soldier",
+      "release_year": 2014,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Steve uncovers the infiltration of S.H.I.E.L.D.",
+      "characters": [
+        "Steve Rogers",
+        "Natasha Romanoff",
+        "Sam Wilson",
+        "Bucky Barnes",
+        "Alexander Pierce"
+      ],
+      "event_summary": "Steve and his allies uncover a conspiracy within S.H.I.E.L.D. involving HYDRA.",
+      "consequence": "Destabilises S.H.I.E.L.D. and reveals that Bucky has been turned into the Winter Soldier.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E013",
+      "film": "Guardians of the Galaxy",
+      "release_year": 2014,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The Guardians form",
+      "characters": [
+        "Peter Quill",
+        "Gamora",
+        "Drax",
+        "Rocket",
+        "Groot"
+      ],
+      "event_summary": "A group of criminals and outcasts become reluctant allies while trying to prevent the Power Stone from being used destructively.",
+      "consequence": "Introduces a major cosmic team and expands the MCU beyond Earth.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E014",
+      "film": "Avengers: Age of Ultron",
+      "release_year": 2015,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Ultron is created",
+      "characters": [
+        "Tony Stark",
+        "Bruce Banner",
+        "Ultron"
+      ],
+      "event_summary": "An attempt to create a protective global intelligence results in Ultron, who turns against humanity.",
+      "consequence": "Creates a major new threat and contributes to tensions among the Avengers.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E015",
+      "film": "Avengers: Age of Ultron",
+      "release_year": 2015,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "The Avengers stop Ultron in Sokovia",
+      "characters": [
+        "Avengers",
+        "Ultron",
+        "Wanda Maximoff",
+        "Pietro Maximoff",
+        "Vision"
+      ],
+      "event_summary": "The Avengers prevent Ultron's plan from succeeding, but the battle causes severe destruction in Sokovia.",
+      "consequence": "Leads to public scrutiny and political pressure on the Avengers.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E016",
+      "film": "Ant-Man",
+      "release_year": 2015,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Scott Lang becomes Ant-Man",
+      "characters": [
+        "Scott Lang",
+        "Hank Pym",
+        "Hope van Dyne"
+      ],
+      "event_summary": "Scott is recruited to use the Ant-Man suit and Pym Particle technology to stop Darren Cross.",
+      "consequence": "Introduces size-changing technology and Scott Lang to the MCU.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E017",
+      "film": "Captain America: Civil War",
+      "release_year": 2016,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The Avengers split over government oversight",
+      "characters": [
+        "Steve Rogers",
+        "Tony Stark",
+        "Natasha Romanoff",
+        "Sam Wilson",
+        "Bucky Barnes",
+        "T'Challa"
+      ],
+      "event_summary": "The Sokovia Accords divide the Avengers over whether enhanced individuals should operate under international oversight.",
+      "consequence": "Creates a lasting fracture between Steve and Tony's groups.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E018",
+      "film": "Doctor Strange",
+      "release_year": 2016,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Stephen Strange becomes a sorcerer",
+      "characters": [
+        "Stephen Strange",
+        "The Ancient One",
+        "Mordo",
+        "Wong"
+      ],
+      "event_summary": "After a serious injury ends his surgical career, Stephen studies the mystic arts and becomes a sorcerer.",
+      "consequence": "Introduces magic and mystical threats as major parts of the MCU.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E019",
+      "film": "Guardians of the Galaxy Vol. 2",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Peter Quill discovers his parentage",
+      "characters": [
+        "Peter Quill",
+        "Ego",
+        "Gamora",
+        "Guardians"
+      ],
+      "event_summary": "Peter meets Ego and learns about his unusual parentage, while the Guardians confront Ego's plan.",
+      "consequence": "Deepens the Guardians' chosen-family bonds and removes a major cosmic threat.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E020",
+      "film": "Spider-Man: Homecoming",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Peter Parker tries to prove himself as Spider-Man",
+      "characters": [
+        "Peter Parker",
+        "Tony Stark",
+        "Adrian Toomes"
+      ],
+      "event_summary": "Peter balances school life with street-level hero work while trying to earn Tony Stark's trust.",
+      "consequence": "Establishes Peter's independent identity and his relationship with Tony.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E021",
+      "film": "Thor: Ragnarok",
+      "release_year": 2017,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Asgard faces Hela",
+      "characters": [
+        "Thor",
+        "Loki",
+        "Hela",
+        "Valkyrie",
+        "Bruce Banner"
+      ],
+      "event_summary": "Thor returns to Asgard and confronts Hela, whose arrival threatens the realm.",
+      "consequence": "Asgard is destroyed during Ragnarok, and its people become refugees.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E022",
+      "film": "Black Panther",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "T'Challa becomes king and faces Killmonger",
+      "characters": [
+        "T'Challa",
+        "Shuri",
+        "Nakia",
+        "Okoye",
+        "Erik Killmonger"
+      ],
+      "event_summary": "T'Challa takes the throne of Wakanda and is challenged by Erik Killmonger over the nation's role in the world.",
+      "consequence": "Wakanda's political and international role changes.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E023",
+      "film": "Avengers: Infinity War",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Thanos collects the Infinity Stones",
+      "characters": [
+        "Thanos",
+        "Avengers",
+        "Guardians of the Galaxy",
+        "Doctor Strange"
+      ],
+      "event_summary": "Thanos pursues the Infinity Stones while heroes across the universe try to stop him.",
+      "consequence": "The conflict brings multiple hero teams together and leads to a universe-wide catastrophe.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E024",
+      "film": "Avengers: Infinity War",
+      "release_year": 2018,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "The Blip begins",
+      "characters": [
+        "Thanos",
+        "Avengers",
+        "Universe-wide population"
+      ],
+      "event_summary": "Thanos uses the completed Infinity Gauntlet to erase half of all life in the universe.",
+      "consequence": "The surviving characters live in a radically changed universe for five years.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E025",
+      "film": "Avengers: Endgame",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The surviving Avengers plan a time heist",
+      "characters": [
+        "Tony Stark",
+        "Steve Rogers",
+        "Natasha Romanoff",
+        "Thor",
+        "Bruce Banner",
+        "Clint Barton",
+        "Scott Lang"
+      ],
+      "event_summary": "The Avengers use time travel through the Quantum Realm to retrieve the Infinity Stones from different points in the past.",
+      "consequence": "Creates a chance to reverse the Blip but introduces branching timeline consequences.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "avengers_reference"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E026",
+      "film": "Avengers: Endgame",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 2,
+      "event_title": "The Blip is reversed",
+      "characters": [
+        "Bruce Banner",
+        "Avengers",
+        "Universe-wide population"
+      ],
+      "event_summary": "The Avengers use the Infinity Stones to restore those erased by Thanos.",
+      "consequence": "The restored population returns, and the final battle against Thanos follows.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E027",
+      "film": "Avengers: Endgame",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 3,
+      "event_title": "Tony Stark sacrifices himself",
+      "characters": [
+        "Tony Stark",
+        "Thanos",
+        "Avengers"
+      ],
+      "event_summary": "Tony uses the Infinity Stones to defeat Thanos and his forces, dying from the energy released.",
+      "consequence": "Ends Tony's central MCU arc and changes the Avengers permanently.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E028",
+      "film": "Avengers: Endgame",
+      "release_year": 2019,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 4,
+      "event_title": "Steve Rogers returns the stones and passes on the shield",
+      "characters": [
+        "Steve Rogers",
+        "Sam Wilson",
+        "Bucky Barnes"
+      ],
+      "event_summary": "Steve completes the task of returning the Infinity Stones and later gives the Captain America shield to Sam Wilson.",
+      "consequence": "Passes the Captain America legacy to Sam.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E029",
+      "film": "Spider-Man: No Way Home",
+      "release_year": 2021,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "A spell opens the door to Spider-Man variants",
+      "characters": [
+        "Peter Parker",
+        "Stephen Strange",
+        "Peter Parker variants"
+      ],
+      "event_summary": "A spell intended to change public knowledge of Peter's identity goes wrong and brings people connected to other Spider-Man realities into the MCU.",
+      "consequence": "Makes multiverse crossovers central to the Spider-Man story.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E030",
+      "film": "Doctor Strange in the Multiverse of Madness",
+      "release_year": 2022,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "America Chavez travels between universes",
+      "characters": [
+        "America Chavez",
+        "Stephen Strange",
+        "Wanda Maximoff"
+      ],
+      "event_summary": "America's ability to cross realities draws Stephen Strange into a multiversal conflict with Wanda.",
+      "consequence": "Expands the MCU's depiction of alternate universes and incursions-related risks.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E031",
+      "film": "Black Panther: Wakanda Forever",
+      "release_year": 2022,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Wakanda confronts Talokan",
+      "characters": [
+        "Shuri",
+        "Namor",
+        "Okoye",
+        "Nakia",
+        "Riri Williams"
+      ],
+      "event_summary": "Wakanda faces a conflict with the underwater nation of Talokan while dealing with T'Challa's death.",
+      "consequence": "Reshapes Wakanda's leadership and its relationship with the outside world.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E032",
+      "film": "Ant-Man and the Wasp: Quantumania",
+      "release_year": 2023,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The Ant-Man team enters the Quantum Realm",
+      "characters": [
+        "Scott Lang",
+        "Hope van Dyne",
+        "Cassie Lang",
+        "Kang"
+      ],
+      "event_summary": "The team is pulled into the Quantum Realm and encounters Kang and the societies living there.",
+      "consequence": "Introduces a multiversal-level antagonist and raises questions about timeline threats.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E033",
+      "film": "Guardians of the Galaxy Vol. 3",
+      "release_year": 2023,
+      "continuity_id": "mcu_main",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The Guardians confront the High Evolutionary",
+      "characters": [
+        "Rocket",
+        "Peter Quill",
+        "Gamora",
+        "Nebula",
+        "Drax",
+        "Mantis"
+      ],
+      "event_summary": "The Guardians undertake a mission to save Rocket and confront the High Evolutionary's experiments.",
+      "consequence": "Resolves key character arcs and changes the Guardians' team configuration.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "MCU-E034",
+      "film": "Deadpool & Wolverine",
+      "release_year": 2024,
+      "continuity_id": "fox_xmen",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "Deadpool is drawn into a multiversal crisis",
+      "characters": [
+        "Wade Wilson",
+        "Logan",
+        "Mr. Paradox",
+        "Cassandra Nova"
+      ],
+      "event_summary": "Deadpool's reality faces a threat connected to the multiverse and he teams up with a Wolverine variant.",
+      "consequence": "Connects Fox-era characters with the wider MCU multiverse framework.",
+      "confidence": "high",
+      "source_ids": [
+        "mcu_film_catalogue",
+        "disney_doomsday_cast_2026"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "FF-E001",
+      "film": "The Fantastic Four: First Steps",
+      "release_year": 2025,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "film_narrative_order",
+      "event_order": 1,
+      "event_title": "The Fantastic Four protect Earth-828",
+      "characters": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Galactus",
+        "Silver Surfer"
+      ],
+      "event_summary": "The Fantastic Four face a cosmic threat to their retro-futuristic world, establishing their home reality and team dynamic.",
+      "consequence": "Introduces Earth-828 as a distinct film world relevant to the wider multiverse story.",
+      "confidence": "high",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "mcu_film_catalogue"
+      ],
+      "spoiler_level": "major_spoiler"
+    },
+    {
+      "event_id": "DD-E001",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "fox_xmen",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 1,
+      "event_title": "Incursion threatens the X-Men and Spider-Man realities",
+      "characters": [
+        "Deadpool",
+        "Wolverine",
+        "Magneto",
+        "Tobey Maguire's Spider-Man"
+      ],
+      "event_summary": "The user's watch recap describes the X-Men world and a Spider-Man world approaching collision, with an antimatter-bomb sequence taking place during the crisis.",
+      "consequence": "Introduces the threat of universes colliding and being destroyed.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E002",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 2,
+      "event_title": "Steve Rogers and family arrive in Earth-828",
+      "characters": [
+        "Steve Rogers",
+        "Peggy Carter",
+        "James",
+        "Loki",
+        "Victor von Doom"
+      ],
+      "event_summary": "The user's recap links Steve, Peggy and their son arriving in Earth-828 with a disruption to Doom's experiment and the loss of Doom's family.",
+      "consequence": "Connects Steve's timeline actions to Doom's personal tragedy, according to the user's recollection.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E003",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 3,
+      "event_title": "Doom and Reed plan to separate the colliding worlds",
+      "characters": [
+        "Victor von Doom",
+        "Reed Richards",
+        "Fantastic Four"
+      ],
+      "event_summary": "The user's recap describes Doom and Reed developing a plasma-beam or cannon plan intended to push the colliding planets apart.",
+      "consequence": "Creates the apparent alliance that later becomes a betrayal.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E004",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 4,
+      "event_title": "Heroes from multiple realities cooperate",
+      "characters": [
+        "Avengers",
+        "New Avengers",
+        "X-Men",
+        "Fantastic Four"
+      ],
+      "event_summary": "The user's recap describes teams from the Avengers, New Avengers, X-Men and Fantastic Four working across the threatened worlds.",
+      "consequence": "Forms a cross-universe coalition.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E005",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 5,
+      "event_title": "The heroes learn Loki's tree heart was stolen",
+      "characters": [
+        "Thor",
+        "Loki",
+        "Mobius"
+      ],
+      "event_summary": "The user's recap says a memory or record leads the heroes to learn that Loki's multiversal tree heart was stolen, leaving a small number of universes at risk.",
+      "consequence": "Provides the missing-heart explanation for the multiversal crisis, as recalled by the user.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E006",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 6,
+      "event_title": "Doom is revealed as the architect of the crisis",
+      "characters": [
+        "Victor von Doom",
+        "Thor",
+        "Mobius"
+      ],
+      "event_summary": "The user's recap says the heroes discover Doom is responsible for or manipulating the incursions.",
+      "consequence": "Turns Doom from apparent collaborator into the central antagonist.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E007",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 7,
+      "event_title": "Doom redirects the separation beams",
+      "characters": [
+        "Victor von Doom",
+        "Scott Lang",
+        "Ant-Man"
+      ],
+      "event_summary": "The user's recap says Doom redirects the beams to cause the final worlds to collide; Scott Lang dies while trying to disable one of the systems.",
+      "consequence": "Reveals Doom's betrayal and the cost of resisting him.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E008",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 8,
+      "event_title": "Doom's grief is tied to Steve's timeline disruption",
+      "characters": [
+        "Victor von Doom",
+        "Steve Rogers",
+        "Peggy Carter"
+      ],
+      "event_summary": "The user's recap connects Steve's return to Peggy with a space-time disturbance that leads to the deaths of Doom's wife and child.",
+      "consequence": "Explains Doom's belief that the multiverse is a disease and his desire to replace it with one reality.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E009",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 9,
+      "event_title": "Doom suspends captured heroes",
+      "characters": [
+        "Victor von Doom",
+        "Captured heroes"
+      ],
+      "event_summary": "The user's recap says Doom magically pauses or suspends heroes rather than killing them outright.",
+      "consequence": "Leaves the heroes contained while Doom advances his plan.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E010",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 10,
+      "event_title": "Thor receives the Odin Force and fights Doom",
+      "characters": [
+        "Thor",
+        "Odin",
+        "Victor von Doom"
+      ],
+      "event_summary": "The user's clarification says Odin grants Thor the Odin Force before Thor fights Doom and loses.",
+      "consequence": "Shows Thor's final attempt to stop Doom and leads to Thor being used as the sacrifice.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E011",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 11,
+      "event_title": "Steve wields Mjolnir",
+      "characters": [
+        "Steve Rogers",
+        "Thor"
+      ],
+      "event_summary": "The user's clarification identifies Mjolnir as Thor's hammer, which Steve Rogers is using during the battle sequence; Thor has Stormbreaker.",
+      "consequence": "Adds Steve's use of Mjolnir to the final battle.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E012",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "fox_xmen",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 12,
+      "event_title": "Magneto boosts Shang-Chi's Ten Rings",
+      "characters": [
+        "Magneto",
+        "Shang-Chi"
+      ],
+      "event_summary": "The user's clarification says Magneto boosts Shang-Chi's power, allowing him to enlarge the Ten Rings in an attempt to hold back the colliding worlds.",
+      "consequence": "Shows a combined use of mutant power and the Ten Rings.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E013",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 13,
+      "event_title": "Bob uses his immense power against the collision",
+      "characters": [
+        "Bob Reynolds",
+        "Sentry",
+        "X-Men ally"
+      ],
+      "event_summary": "The user's recap says Bob accesses his immense power with help from an X-Men character to try to prevent the worlds from colliding.",
+      "consequence": "The heroes make another attempt to stop the destruction.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E014",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 14,
+      "event_title": "Thor unmasks Doom and is defeated",
+      "characters": [
+        "Thor",
+        "Victor von Doom"
+      ],
+      "event_summary": "The user's recap says Thor removes Doom's mask, sees a face resembling Tony Stark, says 'Stark', and is defeated.",
+      "consequence": "Highlights the visual connection between Doom's actor and Tony Stark while establishing Doom's victory over Thor.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E015",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 15,
+      "event_title": "Thor is sacrificed and Doom creates a new world",
+      "characters": [
+        "Thor",
+        "Victor von Doom",
+        "God Emperor Doom"
+      ],
+      "event_summary": "The user's clarification says Doom uses Thor as the sacrifice required for his spell to create a new universe/world in which he becomes its ruler.",
+      "consequence": "Doom completes his plan and establishes a new reality.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E016",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_fantastic_four_828",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 16,
+      "event_title": "God Emperor Doom rules the new world",
+      "characters": [
+        "God Emperor Doom",
+        "Reed Richards",
+        "Fantastic Four",
+        "Captured heroes"
+      ],
+      "event_summary": "The user's recap describes a new world where Doom is worshipped as God Emperor and the surviving/captured heroes appear to live under his rule.",
+      "consequence": "Ends the film with Doom victorious and sets up the next chapter.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E017",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 17,
+      "event_title": "An alternate Tony Stark appears in a pod",
+      "characters": [
+        "Tony Stark variant"
+      ],
+      "event_summary": "The user's recap describes a pod marked Stark Enterprises arriving in the new world; an alternate Tony Stark opens his eyes inside it.",
+      "consequence": "Teases a distinct Tony Stark variant in the new reality.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E018",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 18,
+      "event_title": "God Emperor Doom will return",
+      "characters": [
+        "God Emperor Doom"
+      ],
+      "event_summary": "The user's recap recalls a credits message stating that God Emperor Doom will return.",
+      "consequence": "Teases a continuation of Doom's story.",
+      "confidence": "user_recalled_needs_scene_verification",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    },
+    {
+      "event_id": "DD-E019",
+      "film": "Avengers: Doomsday",
+      "release_year": 2026,
+      "continuity_id": "mcu_main",
+      "sequence_type": "user_recalled_film_order",
+      "event_order": 19,
+      "event_title": "Red Hulk-like figures ride dinosaurs",
+      "characters": [
+        "Red Hulk-like figures",
+        "Dinosaurs"
+      ],
+      "event_summary": "The user's recap describes an additional post-credits scene showing Red Hulk-like figures riding dinosaurs.",
+      "consequence": "May hint at unusual territories or factions in Doom's new world; exact meaning is not established by the visual alone.",
+      "confidence": "user_recalled_visual_interpretation_unverified",
+      "source_ids": [
+        "user_doomsday_watch_recap"
+      ],
+      "spoiler_level": "full_spoilers"
+    }
+  ],
+  "timeline_views": {
+    "release_order_note": "Sort MCU events by film release_year, then by event_order within each film. This is a release-order view, not in-universe chronology.",
+    "in_universe_order_status": "not_built",
+    "multiverse_crossovers_status": "provisional",
+    "doomsday_order_status": "user_recalled_sequence_needs_scene_verification"
+  },
+  "source_registry": [
+    {
+      "source_id": "mcu_film_catalogue",
+      "title": "Marvel Cinematic Universe film catalogue",
+      "publisher": "Disney+",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "source_type": "official_platform_guide",
+      "reliability": "high_for_film_catalogue",
+      "limitations": "Catalogue source; not a detailed scene-by-scene reference."
+    },
+    {
+      "source_id": "avengers_reference",
+      "title": "Avengers (Marvel Cinematic Universe)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers_(Marvel_Cinematic_Universe)",
+      "source_type": "tertiary_reference",
+      "reliability": "medium_reference_only",
+      "limitations": "Community-edited; use for cross-checking, not as sole canon authority."
+    },
+    {
+      "source_id": "mcu_character_reference",
+      "title": "Characters of the Marvel Cinematic Universe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe",
+      "source_type": "tertiary_reference",
+      "reliability": "medium_reference_only",
+      "limitations": "Includes television and film; filter to theatrical movie events."
+    },
+    {
+      "source_id": "user_doomsday_watch_recap",
+      "title": "User's firsthand Avengers: Doomsday watch recap",
+      "publisher": "User-provided recollection",
+      "url": null,
+      "source_type": "user_firsthand_watch_recap",
+      "reliability": "primary_recollection_pending_scene_review",
+      "limitations": "Paraphrased recollection; confidence labels must remain attached."
+    }
+  ],
+  "data_quality_rules": [
+    "Each event must belong to exactly one continuity_id unless the film explicitly depicts a crossover.",
+    "Do not infer exact dates from release years.",
+    "Do not mix release order with in-universe chronological order.",
+    "Do not promote user-recalled Doomsday events to verified canon without review.",
+    "Character names should use the same canonical IDs as marvel_characters.json where possible.",
+    "Keep an event's consequence separate from what visibly happens in the scene.",
+    "Use source_ids for every event record."
+  ],
+  "known_gaps": [
+    "Only major MCU events are included in this first pass; many films and important scenes still need event records.",
+    "No definitive in-universe chronology is claimed.",
+    "The Fantastic Four and Fox X-Men cross-continuity details require scene-level validation.",
+    "Doomsday entries follow the user's recalled sequence and are provisional."
+  ]
+}

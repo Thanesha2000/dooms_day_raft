@@ -1,0 +1,1566 @@
+{
+  "dataset_name": "ASK STARK — Marvel Movie Character Knowledge Base",
+  "dataset_version": "0.1.0",
+  "created_date": "2026-12-19",
+  "purpose": "Continuity-aware character profiles for movie-focused Marvel retrieval, character comparison and RAFT training.",
+  "scope": {
+    "primary_scope": "Theatrical Marvel movie portrayals, with MCU characters prioritised.",
+    "continuity_policy": "A character appearing in multiple universes receives a separate character_id for each film version. Never merge actors, feats, relationships or powers across versions.",
+    "film_vs_comics_policy": "Comic-book abilities are not automatically assigned to a movie character. Store only film-established powers and mark uncertain claims.",
+    "television_policy": "TV-origin characters mentioned in a film crossover cast guide are flagged as cross_media_reference and excluded from strict movie-only training unless the project later expands scope.",
+    "spoiler_policy": "Full spoilers are allowed in the internal knowledge base; user-facing answers should be spoiler-labelled where appropriate."
+  },
+  "characters": [
+    {
+      "character_id": "tony_stark_mcu",
+      "canonical_name": "Tony Stark",
+      "aliases": [
+        "Iron Man"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Robert Downey Jr.",
+      "first_film_appearance": "Iron Man (2008)",
+      "character_role": "Inventor, industrialist and Avenger",
+      "abilities": [
+        "Exceptional engineering and strategic intelligence",
+        "Uses powered armor for flight, strength enhancement, protection and ranged attacks"
+      ],
+      "equipment_and_technology": [
+        "Iron Man armor suits",
+        "Arc reactor technology",
+        "AI-assisted systems and specialised tools"
+      ],
+      "strengths": [
+        "Rapid prototyping",
+        "Tactical improvisation",
+        "Engineering under pressure"
+      ],
+      "known_limitations": [
+        "Human without armor; suits can be damaged or depleted"
+      ],
+      "affiliations": [
+        "Avengers",
+        "Stark Industries"
+      ],
+      "relationships": [
+        "Pepper Potts",
+        "James Rhodes",
+        "Peter Parker",
+        "Steve Rogers"
+      ],
+      "movie_specific_feats": [
+        "Develops successive Iron Man armors",
+        "Helps defeat major threats alongside the Avengers",
+        "Makes the decisive sacrifice in Avengers: Endgame"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Do not merge this character identity with Victor von Doom. A shared actor does not make them the same person."
+    },
+    {
+      "character_id": "steve_rogers_mcu",
+      "canonical_name": "Steve Rogers",
+      "aliases": [
+        "Captain America",
+        "Nomad (briefly)"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Chris Evans",
+      "first_film_appearance": "Captain America: The First Avenger (2011)",
+      "character_role": "Super-soldier and former Avengers leader",
+      "abilities": [
+        "Enhanced strength, speed, stamina, agility and durability from the Super-Soldier Serum",
+        "Exceptional tactical leadership"
+      ],
+      "equipment_and_technology": [
+        "Vibranium shield",
+        "Mjolnir (wielded in Avengers: Endgame)"
+      ],
+      "strengths": [
+        "Leadership",
+        "Close-quarters combat",
+        "Battlefield improvisation"
+      ],
+      "known_limitations": [
+        "Not invulnerable; physical limits remain"
+      ],
+      "affiliations": [
+        "United States Army",
+        "Avengers"
+      ],
+      "relationships": [
+        "Peggy Carter",
+        "Bucky Barnes",
+        "Sam Wilson",
+        "Tony Stark"
+      ],
+      "movie_specific_feats": [
+        "Leads the Avengers",
+        "Wields Mjolnir in Avengers: Endgame",
+        "Passes the Captain America shield to Sam Wilson"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Keep Steve's original timeline history separate from any later multiverse or Doomsday plot claims."
+    },
+    {
+      "character_id": "thor_mcu",
+      "canonical_name": "Thor Odinson",
+      "aliases": [
+        "Thor",
+        "God of Thunder"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Chris Hemsworth",
+      "first_film_appearance": "Thor (2011)",
+      "character_role": "Asgardian prince and Avenger",
+      "abilities": [
+        "Superhuman strength and durability",
+        "Lightning and storm manipulation",
+        "Long-lived Asgardian physiology"
+      ],
+      "equipment_and_technology": [
+        "Mjolnir",
+        "Stormbreaker"
+      ],
+      "strengths": [
+        "High combat experience",
+        "Powerful area attacks",
+        "Can fight cosmic-level opponents"
+      ],
+      "known_limitations": [
+        "Can be overpowered by sufficiently powerful enemies; weapons and circumstances affect combat"
+      ],
+      "affiliations": [
+        "Asgard",
+        "Avengers",
+        "Guardians of the Galaxy (temporary association)"
+      ],
+      "relationships": [
+        "Odin",
+        "Loki",
+        "Jane Foster",
+        "Steve Rogers"
+      ],
+      "movie_specific_feats": [
+        "Defeats major threats across the Thor and Avengers films",
+        "Wields Stormbreaker in Avengers: Infinity War and Endgame"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Odin Force claims associated with the user's Doomsday recap are stored separately as user-recalled events pending scene verification."
+    },
+    {
+      "character_id": "bruce_banner_mcu",
+      "canonical_name": "Bruce Banner",
+      "aliases": [
+        "Hulk",
+        "The Hulk"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Mark Ruffalo",
+      "first_film_appearance": "The Avengers (2012)",
+      "character_role": "Scientist and Avenger",
+      "abilities": [
+        "Transforms into Hulk",
+        "Hulk form has immense strength, durability and regenerative capacity",
+        "Scientific expertise in gamma radiation"
+      ],
+      "equipment_and_technology": [
+        "Gamma research equipment"
+      ],
+      "strengths": [
+        "Scientific problem-solving",
+        "Extreme physical power when transformed"
+      ],
+      "known_limitations": [
+        "Transformation and control have varied across his film arc"
+      ],
+      "affiliations": [
+        "Avengers"
+      ],
+      "relationships": [
+        "Tony Stark",
+        "Natasha Romanoff",
+        "Thor"
+      ],
+      "movie_specific_feats": [
+        "Helps develop the time-travel plan in Avengers: Endgame",
+        "Uses the Infinity Stones in Hulk form"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Distinguish Bruce Banner's human form, Hulk and Smart Hulk when recording feats."
+    },
+    {
+      "character_id": "natasha_romanoff_mcu",
+      "canonical_name": "Natasha Romanoff",
+      "aliases": [
+        "Black Widow"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Scarlett Johansson",
+      "first_film_appearance": "Iron Man 2 (2010)",
+      "character_role": "Spy and Avenger",
+      "abilities": [
+        "Elite espionage",
+        "Peak human conditioning",
+        "Martial arts and tactical infiltration"
+      ],
+      "equipment_and_technology": [
+        "Widow's Bite",
+        "Firearms and espionage equipment"
+      ],
+      "strengths": [
+        "Stealth",
+        "Disguise",
+        "Interrogation and close combat"
+      ],
+      "known_limitations": [
+        "No superhuman durability or healing"
+      ],
+      "affiliations": [
+        "S.H.I.E.L.D.",
+        "Avengers",
+        "Red Room"
+      ],
+      "relationships": [
+        "Clint Barton",
+        "Yelena Belova",
+        "Steve Rogers"
+      ],
+      "movie_specific_feats": [
+        "Uncovers the truth about S.H.I.E.L.D. in The Winter Soldier",
+        "Sacrifices herself on Vormir in Avengers: Endgame"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "sam_wilson_mcu",
+      "canonical_name": "Sam Wilson",
+      "aliases": [
+        "Falcon",
+        "Captain America"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Anthony Mackie",
+      "first_film_appearance": "Captain America: The Winter Soldier (2014)",
+      "character_role": "Former pararescue airman and Captain America",
+      "abilities": [
+        "Expert aerial mobility using flight equipment",
+        "Military tactics and leadership"
+      ],
+      "equipment_and_technology": [
+        "EXO-7 Falcon flight suit",
+        "Captain America shield"
+      ],
+      "strengths": [
+        "Aerial combat",
+        "Team coordination",
+        "Leadership"
+      ],
+      "known_limitations": [
+        "No Super-Soldier Serum; relies on training and equipment"
+      ],
+      "affiliations": [
+        "Avengers",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Steve Rogers",
+        "Joaquin Torres",
+        "Bucky Barnes"
+      ],
+      "movie_specific_feats": [
+        "Takes up the Captain America mantle",
+        "Leads the team in Captain America: Brave New World"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Disney+ describes Sam as not having Super-Soldier Serum; do not assign Steve's enhanced physiology to Sam."
+    },
+    {
+      "character_id": "scott_lang_mcu",
+      "canonical_name": "Scott Lang",
+      "aliases": [
+        "Ant-Man"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Paul Rudd",
+      "first_film_appearance": "Ant-Man (2015)",
+      "character_role": "Former thief, engineer-adjacent problem solver and Avenger",
+      "abilities": [
+        "Can shrink and grow using Pym Particle technology",
+        "Can communicate with and control ants using specialised systems"
+      ],
+      "equipment_and_technology": [
+        "Ant-Man suit",
+        "Pym Particles"
+      ],
+      "strengths": [
+        "Stealth at small scale",
+        "Size manipulation",
+        "Improvisational problem-solving"
+      ],
+      "known_limitations": [
+        "Suit and particle supply/operation constrain use"
+      ],
+      "affiliations": [
+        "Avengers",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Hope van Dyne",
+        "Cassie Lang",
+        "Hank Pym"
+      ],
+      "movie_specific_feats": [
+        "Participates in the Quantum Realm time-travel plan",
+        "Uses giant-size form in battle"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "user_doomsday_watch_recap"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "loki_mcu",
+      "canonical_name": "Loki",
+      "aliases": [
+        "God of Mischief"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Tom Hiddleston",
+      "first_film_appearance": "Thor (2011)",
+      "character_role": "Asgardian/Frost Giant prince and master of deception",
+      "abilities": [
+        "Illusions and shapeshifting",
+        "Sorcery",
+        "Enhanced Asgardian physiology"
+      ],
+      "equipment_and_technology": [
+        "Daggers and illusion-based tools"
+      ],
+      "strengths": [
+        "Deception",
+        "Strategic manipulation",
+        "Magic"
+      ],
+      "known_limitations": [
+        "Often relies on misdirection; can be physically outmatched"
+      ],
+      "affiliations": [
+        "Asgard (former)",
+        "Time Variance Authority (variant-specific context)"
+      ],
+      "relationships": [
+        "Thor",
+        "Odin",
+        "Mobius"
+      ],
+      "movie_specific_feats": [
+        "Creates major conflicts and later develops a more protective relationship with other timelines"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "The Loki associated with the multiversal tree is a specific character arc/variant; keep version identity explicit."
+    },
+    {
+      "character_id": "mobius_m_mobius",
+      "canonical_name": "Mobius M. Mobius",
+      "aliases": [
+        "Mobius"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Owen Wilson",
+      "first_film_appearance": "Not yet assigned a film appearance in this movie-only dataset",
+      "character_role": "TV-origin TVA agent; included as a cross-media reference only",
+      "abilities": [
+        "TVA operational knowledge",
+        "Timeline investigation"
+      ],
+      "equipment_and_technology": [
+        "TVA technology"
+      ],
+      "strengths": [
+        "Investigation",
+        "Institutional knowledge"
+      ],
+      "known_limitations": [
+        "Not established as a film-only character in this seed"
+      ],
+      "affiliations": [
+        "Time Variance Authority"
+      ],
+      "relationships": [
+        "Loki"
+      ],
+      "movie_specific_feats": [],
+      "profile_status": "cross_media_reference_excluded_from_movie_only_training",
+      "source_ids": [
+        "mcu_characters_wikipedia"
+      ],
+      "notes": "Included because the user's recap mentions him. Exclude from a strictly theatrical-movie-only training corpus unless a film appearance is verified."
+    },
+    {
+      "character_id": "peter_parker_mcu",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Tom Holland",
+      "first_film_appearance": "Captain America: Civil War (2016)",
+      "character_role": "Young superhero and Avenger ally",
+      "abilities": [
+        "Enhanced strength, agility and reflexes",
+        "Spider-sense",
+        "Wall-crawling"
+      ],
+      "equipment_and_technology": [
+        "Web-shooters",
+        "Spider-Man suit"
+      ],
+      "strengths": [
+        "Agility",
+        "Rapid improvisation",
+        "Engineering aptitude"
+      ],
+      "known_limitations": [
+        "Young and comparatively inexperienced in early appearances"
+      ],
+      "affiliations": [
+        "Avengers (ally/member context varies)"
+      ],
+      "relationships": [
+        "Tony Stark",
+        "May Parker",
+        "MJ",
+        "Ned Leeds"
+      ],
+      "movie_specific_feats": [
+        "Fights alongside the Avengers",
+        "Uses scientific improvisation against powerful enemies"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "avengers_mcu_wikipedia"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "peter_parker_raimi",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "raimi_spiderman",
+      "portrayed_by": "Tobey Maguire",
+      "first_film_appearance": "Spider-Man (2002)",
+      "character_role": "Independent New York superhero",
+      "abilities": [
+        "Enhanced strength, agility and reflexes",
+        "Wall-crawling",
+        "Organic web production"
+      ],
+      "equipment_and_technology": [
+        "No standard mechanical web-shooters in this film version"
+      ],
+      "strengths": [
+        "Close combat",
+        "Resilience",
+        "Scientific intelligence"
+      ],
+      "known_limitations": [
+        "Personal relationships can affect judgement"
+      ],
+      "affiliations": [
+        "Independent hero"
+      ],
+      "relationships": [
+        "Mary Jane Watson",
+        "Aunt May",
+        "Harry Osborn"
+      ],
+      "movie_specific_feats": [
+        "Defeats Green Goblin and other threats in his own film continuity"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Do not merge feats or relationships with Tom Holland or Andrew Garfield versions."
+    },
+    {
+      "character_id": "peter_parker_amazing",
+      "canonical_name": "Peter Parker",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "continuity_id": "amazing_spiderman",
+      "portrayed_by": "Andrew Garfield",
+      "first_film_appearance": "The Amazing Spider-Man (2012)",
+      "character_role": "Independent New York superhero",
+      "abilities": [
+        "Enhanced strength, agility and reflexes",
+        "Wall-crawling",
+        "Spider-sense-like danger awareness"
+      ],
+      "equipment_and_technology": [
+        "Mechanical web-shooters"
+      ],
+      "strengths": [
+        "Agility",
+        "Scientific curiosity",
+        "Improvisation"
+      ],
+      "known_limitations": [
+        "Personal losses affect his decisions"
+      ],
+      "affiliations": [
+        "Independent hero"
+      ],
+      "relationships": [
+        "Gwen Stacy",
+        "Aunt May",
+        "Uncle Ben"
+      ],
+      "movie_specific_feats": [
+        "Battles the Lizard and Electro in his own film continuity"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Keep separate from MCU and Raimi Spider-Man."
+    },
+    {
+      "character_id": "wade_wilson_fox",
+      "canonical_name": "Wade Wilson",
+      "aliases": [
+        "Deadpool"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": "Ryan Reynolds",
+      "first_film_appearance": "X-Men Origins: Wolverine (2009) / Deadpool (2016)",
+      "character_role": "Mercenary and antihero",
+      "abilities": [
+        "Accelerated healing",
+        "Enhanced physical resilience",
+        "Skilled combatant"
+      ],
+      "equipment_and_technology": [
+        "Firearms",
+        "Blades",
+        "Improvised weapons"
+      ],
+      "strengths": [
+        "Close combat",
+        "Unpredictability",
+        "Improvisation"
+      ],
+      "known_limitations": [
+        "Healing does not mean invulnerability; psychological and physical suffering remain"
+      ],
+      "affiliations": [
+        "X-Force (later association)"
+      ],
+      "relationships": [
+        "Vanessa",
+        "Wolverine",
+        "Blind Al"
+      ],
+      "movie_specific_feats": [
+        "Survives extreme injuries in his film continuity"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Fox film continuity portrayal; do not treat comic-only abilities as film feats."
+    },
+    {
+      "character_id": "logan_fox",
+      "canonical_name": "Logan",
+      "aliases": [
+        "Wolverine",
+        "James Howlett"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": "Hugh Jackman",
+      "first_film_appearance": "X-Men (2000)",
+      "character_role": "Mutant and X-Men member",
+      "abilities": [
+        "Accelerated healing",
+        "Enhanced senses",
+        "Retractable bone claws, later adamantium claws"
+      ],
+      "equipment_and_technology": [
+        "Adamantium skeleton and claws"
+      ],
+      "strengths": [
+        "Tracking",
+        "Close combat",
+        "Survival"
+      ],
+      "known_limitations": [
+        "Healing can be weakened; age and injuries matter in Logan"
+      ],
+      "affiliations": [
+        "X-Men"
+      ],
+      "relationships": [
+        "Charles Xavier",
+        "Laura",
+        "Jean Grey"
+      ],
+      "movie_specific_feats": [
+        "Fights across multiple X-Men films; protects Laura in Logan"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Timeline and age differ across Fox films; retain film-specific version and year."
+    },
+    {
+      "character_id": "magneto_fox",
+      "canonical_name": "Erik Lehnsherr",
+      "aliases": [
+        "Magneto"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": "Ian McKellen",
+      "first_film_appearance": "X-Men (2000)",
+      "character_role": "Mutant and magnetic-field manipulator",
+      "abilities": [
+        "Magnetism manipulation",
+        "Can move and reshape ferromagnetic materials and influence magnetic fields"
+      ],
+      "equipment_and_technology": [
+        "Helmet designed to resist telepathic intrusion in relevant film portrayals"
+      ],
+      "strengths": [
+        "Large-scale environmental manipulation",
+        "Strategic planning"
+      ],
+      "known_limitations": [
+        "Effectiveness depends on available materials and context"
+      ],
+      "affiliations": [
+        "Brotherhood of Mutants",
+        "X-Men (at times)"
+      ],
+      "relationships": [
+        "Charles Xavier",
+        "Mystique",
+        "Wanda (comic relationship not to be assumed in films)"
+      ],
+      "movie_specific_feats": [
+        "Manipulates metal structures and weapons in Fox X-Men films"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Do not assert that he controls every metal or every atmospheric particle without a scene-specific source."
+    },
+    {
+      "character_id": "charles_xavier_fox",
+      "canonical_name": "Charles Xavier",
+      "aliases": [
+        "Professor X"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": "Patrick Stewart",
+      "first_film_appearance": "X-Men (2000)",
+      "character_role": "Mutant telepath and X-Men founder",
+      "abilities": [
+        "Powerful telepathy",
+        "Can communicate mentally and influence or locate minds"
+      ],
+      "equipment_and_technology": [
+        "Cerebro"
+      ],
+      "strengths": [
+        "Teaching",
+        "Leadership",
+        "Mental coordination"
+      ],
+      "known_limitations": [
+        "Telepathy can be resisted or disrupted in some circumstances"
+      ],
+      "affiliations": [
+        "X-Men"
+      ],
+      "relationships": [
+        "Erik Lehnsherr",
+        "Raven Darkholme",
+        "X-Men students"
+      ],
+      "movie_specific_feats": [
+        "Guides and trains mutant teams across the Fox films"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "scott_summers_fox",
+      "canonical_name": "Scott Summers",
+      "aliases": [
+        "Cyclops"
+      ],
+      "continuity_id": "fox_xmen",
+      "portrayed_by": "James Marsden",
+      "first_film_appearance": "X-Men (2000)",
+      "character_role": "X-Men field leader",
+      "abilities": [
+        "Projects powerful optic blasts"
+      ],
+      "equipment_and_technology": [
+        "Ruby-quartz visor and specialised glasses"
+      ],
+      "strengths": [
+        "Tactical leadership",
+        "Ranged combat"
+      ],
+      "known_limitations": [
+        "Needs visor or controlled eye closure to manage optic blasts"
+      ],
+      "affiliations": [
+        "X-Men"
+      ],
+      "relationships": [
+        "Charles Xavier",
+        "Jean Grey",
+        "Storm"
+      ],
+      "movie_specific_feats": [
+        "Leads X-Men missions and uses optic blasts in combat"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "reed_richards_828",
+      "canonical_name": "Reed Richards",
+      "aliases": [
+        "Mister Fantastic"
+      ],
+      "continuity_id": "mcu_fantastic_four_828",
+      "portrayed_by": "Pedro Pascal",
+      "first_film_appearance": "The Fantastic Four: First Steps (2025)",
+      "character_role": "Scientist and Fantastic Four leader",
+      "abilities": [
+        "Can stretch and reshape his body"
+      ],
+      "equipment_and_technology": [
+        "Advanced scientific equipment and Fantastic Four technology"
+      ],
+      "strengths": [
+        "Exceptional scientific reasoning",
+        "Problem-solving"
+      ],
+      "known_limitations": [
+        "Physical stretching does not make him omnipotent; vulnerabilities must be recorded from film evidence"
+      ],
+      "affiliations": [
+        "Fantastic Four"
+      ],
+      "relationships": [
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Victor von Doom"
+      ],
+      "movie_specific_feats": [
+        "Leads the Fantastic Four and develops solutions to extraordinary scientific threats"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "sue_storm_828",
+      "canonical_name": "Sue Storm",
+      "aliases": [
+        "Invisible Woman"
+      ],
+      "continuity_id": "mcu_fantastic_four_828",
+      "portrayed_by": "Vanessa Kirby",
+      "first_film_appearance": "The Fantastic Four: First Steps (2025)",
+      "character_role": "Fantastic Four member",
+      "abilities": [
+        "Invisibility",
+        "Creates force fields for defence and attack"
+      ],
+      "equipment_and_technology": [
+        "Fantastic Four technology"
+      ],
+      "strengths": [
+        "Protective force fields",
+        "Team coordination"
+      ],
+      "known_limitations": [
+        "Power limits should be recorded from film feats, not assumed from comics"
+      ],
+      "affiliations": [
+        "Fantastic Four"
+      ],
+      "relationships": [
+        "Reed Richards",
+        "Johnny Storm",
+        "Ben Grimm"
+      ],
+      "movie_specific_feats": [
+        "Protects allies with force fields"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "johnny_storm_828",
+      "canonical_name": "Johnny Storm",
+      "aliases": [
+        "Human Torch"
+      ],
+      "continuity_id": "mcu_fantastic_four_828",
+      "portrayed_by": "Joseph Quinn",
+      "first_film_appearance": "The Fantastic Four: First Steps (2025)",
+      "character_role": "Fantastic Four member",
+      "abilities": [
+        "Pyrokinesis / flame generation",
+        "Flight",
+        "High-temperature attacks"
+      ],
+      "equipment_and_technology": [
+        "Fantastic Four technology"
+      ],
+      "strengths": [
+        "Aerial mobility",
+        "Area attacks"
+      ],
+      "known_limitations": [
+        "Heat output and endurance limits need film-specific evidence"
+      ],
+      "affiliations": [
+        "Fantastic Four"
+      ],
+      "relationships": [
+        "Sue Storm",
+        "Reed Richards",
+        "Ben Grimm"
+      ],
+      "movie_specific_feats": [
+        "Uses flame-based powers in combat"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "ben_grimm_828",
+      "canonical_name": "Ben Grimm",
+      "aliases": [
+        "The Thing"
+      ],
+      "continuity_id": "mcu_fantastic_four_828",
+      "portrayed_by": "Ebon Moss-Bachrach",
+      "first_film_appearance": "The Fantastic Four: First Steps (2025)",
+      "character_role": "Fantastic Four member and powerhouse",
+      "abilities": [
+        "Superhuman strength",
+        "Rock-like durable body"
+      ],
+      "equipment_and_technology": [
+        "No defining external weapon"
+      ],
+      "strengths": [
+        "Strength",
+        "Durability",
+        "Loyalty"
+      ],
+      "known_limitations": [
+        "Reduced agility compared with more mobile teammates"
+      ],
+      "affiliations": [
+        "Fantastic Four"
+      ],
+      "relationships": [
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm"
+      ],
+      "movie_specific_feats": [
+        "Serves as the team's close-range powerhouse"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "victor_von_doom_828",
+      "canonical_name": "Victor von Doom",
+      "aliases": [
+        "Doctor Doom"
+      ],
+      "continuity_id": "mcu_fantastic_four_828",
+      "portrayed_by": "Robert Downey Jr.",
+      "first_film_appearance": "Avengers: Doomsday (2026)",
+      "character_role": "Scientist, sorcerer and central antagonist",
+      "abilities": [
+        "Scientific genius",
+        "Sorcery / magic",
+        "Technology-and-magic integration"
+      ],
+      "equipment_and_technology": [
+        "Armoured suit; exact MCU film capabilities must be documented scene by scene"
+      ],
+      "strengths": [
+        "Combines science and magic",
+        "Strategic manipulation"
+      ],
+      "known_limitations": [
+        "Do not import every comic-book power into this film version"
+      ],
+      "affiliations": [
+        "Latveria (franchise background; verify film specifics)"
+      ],
+      "relationships": [
+        "Reed Richards",
+        "Fantastic Four"
+      ],
+      "movie_specific_feats": [
+        "Doomsday-specific feats are held in the user's separate watch-note file and require scene-level validation"
+      ],
+      "profile_status": "film_profile_seed_comics_background_not_imported",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "marvel_hq_doom",
+        "user_doomsday_watch_recap"
+      ],
+      "notes": "Same actor as Tony Stark, but a distinct character identity. Disney+ describes Doom as a scientist, sorcerer and ruler; comic abilities must not automatically be assigned to the film portrayal."
+    },
+    {
+      "character_id": "shang_chi_mcu",
+      "canonical_name": "Xu Shang-Chi",
+      "aliases": [
+        "Shang-Chi"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Simu Liu",
+      "first_film_appearance": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "character_role": "Martial artist and wielder of the Ten Rings",
+      "abilities": [
+        "Exceptional martial arts",
+        "Uses the Ten Rings, which provide offensive and defensive capabilities"
+      ],
+      "equipment_and_technology": [
+        "Ten Rings"
+      ],
+      "strengths": [
+        "Hand-to-hand combat",
+        "Weapon mastery",
+        "Agility"
+      ],
+      "known_limitations": [
+        "Full limits and origin of the rings are not completely established in the first film"
+      ],
+      "affiliations": [
+        "Ta Lo allies",
+        "Avengers (alliance context)"
+      ],
+      "relationships": [
+        "Xu Wenwu",
+        "Katy",
+        "Xialing"
+      ],
+      "movie_specific_feats": [
+        "Masters the Ten Rings and defeats Wenwu's threat"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "user_doomsday_watch_recap"
+      ],
+      "notes": "The user's Doomsday recap says Magneto boosts him so he can enlarge the rings; keep that as a separate user-recalled feat, not a general permanent ability."
+    },
+    {
+      "character_id": "bob_reynolds_mcu",
+      "canonical_name": "Bob Reynolds",
+      "aliases": [
+        "Sentry",
+        "The Void (other aspect)"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Lewis Pullman",
+      "first_film_appearance": "Thunderbolts* (2025)",
+      "character_role": "New Avengers member with immense power",
+      "abilities": [
+        "Sentry-level superhuman power in the film portrayal",
+        "A dangerous alternate aspect/personality is associated with the Void"
+      ],
+      "equipment_and_technology": [
+        "No standard signature weapon recorded"
+      ],
+      "strengths": [
+        "Very high power ceiling",
+        "Potentially overwhelming energy and physical capabilities"
+      ],
+      "known_limitations": [
+        "Psychological state and control are central limitations in the film portrayal"
+      ],
+      "affiliations": [
+        "New Avengers"
+      ],
+      "relationships": [
+        "Yelena Belova",
+        "Other Thunderbolts/New Avengers"
+      ],
+      "movie_specific_feats": [
+        "Displays immense power in Thunderbolts*"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026",
+        "user_doomsday_watch_recap"
+      ],
+      "notes": "Use Bob Reynolds rather than treating 'Bob' as a separate character. Add Doomsday-specific team-up feats only after review."
+    },
+    {
+      "character_id": "yelena_belova_mcu",
+      "canonical_name": "Yelena Belova",
+      "aliases": [
+        "Black Widow"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Florence Pugh",
+      "first_film_appearance": "Black Widow (2021)",
+      "character_role": "Widow operative and New Avengers member",
+      "abilities": [
+        "Elite combat training",
+        "Espionage and tactical skills"
+      ],
+      "equipment_and_technology": [
+        "Firearms",
+        "Widow combat equipment"
+      ],
+      "strengths": [
+        "Stealth",
+        "Close combat",
+        "Tactical judgement"
+      ],
+      "known_limitations": [
+        "No superhuman abilities established"
+      ],
+      "affiliations": [
+        "Red Room",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Natasha Romanoff",
+        "Alexei Shostakov"
+      ],
+      "movie_specific_feats": [
+        "Operates as a skilled field agent and later joins the New Avengers"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "bucky_barnes_mcu",
+      "canonical_name": "James Buchanan Barnes",
+      "aliases": [
+        "Bucky Barnes",
+        "Winter Soldier"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Sebastian Stan",
+      "first_film_appearance": "Captain America: The First Avenger (2011)",
+      "character_role": "Former soldier and enhanced operative",
+      "abilities": [
+        "Enhanced physical abilities from experimentation",
+        "Extensive combat training"
+      ],
+      "equipment_and_technology": [
+        "Metal prosthetic arm"
+      ],
+      "strengths": [
+        "Close combat",
+        "Weapons proficiency",
+        "Stealth"
+      ],
+      "known_limitations": [
+        "Trauma and conditioning are part of his character history"
+      ],
+      "affiliations": [
+        "United States Army",
+        "HYDRA (coerced/former)",
+        "Avengers",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Steve Rogers",
+        "Sam Wilson"
+      ],
+      "movie_specific_feats": [
+        "Fights as the Winter Soldier and later works with the Avengers"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "john_walker_mcu",
+      "canonical_name": "John Walker",
+      "aliases": [
+        "U.S. Agent",
+        "Captain America (former)"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Wyatt Russell",
+      "first_film_appearance": "The Falcon and the Winter Soldier (TV; film-only appearance to be confirmed)",
+      "character_role": "Former U.S. Army officer and New Avengers member",
+      "abilities": [
+        "Enhanced strength after taking a version of the Super-Soldier Serum",
+        "Military training"
+      ],
+      "equipment_and_technology": [
+        "Shield",
+        "Military weapons"
+      ],
+      "strengths": [
+        "Combat experience",
+        "Aggressive close combat"
+      ],
+      "known_limitations": [
+        "Judgement and emotional control can be liabilities"
+      ],
+      "affiliations": [
+        "U.S. military",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Yelena Belova",
+        "Valentina Allegra de Fontaine"
+      ],
+      "movie_specific_feats": [],
+      "profile_status": "cross_media_reference_excluded_from_movie_only_training",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": "Doomsday cast guide lists him, but his origin is TV. Keep his TV-origin information out of a strict movie-only corpus unless separately permitted."
+    },
+    {
+      "character_id": "alexei_shostakov_mcu",
+      "canonical_name": "Alexei Shostakov",
+      "aliases": [
+        "Red Guardian"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "David Harbour",
+      "first_film_appearance": "Black Widow (2021)",
+      "character_role": "Former Soviet super-soldier and New Avengers member",
+      "abilities": [
+        "Enhanced strength and durability from a Soviet super-soldier programme",
+        "Combat training"
+      ],
+      "equipment_and_technology": [
+        "Red Guardian uniform and shield"
+      ],
+      "strengths": [
+        "Strength",
+        "Close combat"
+      ],
+      "known_limitations": [
+        "Not equivalent to Captain America's exact serum or performance"
+      ],
+      "affiliations": [
+        "Red Room programme",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Yelena Belova",
+        "Natasha Romanoff"
+      ],
+      "movie_specific_feats": [
+        "Operates as a super-soldier in Black Widow"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "ava_starr_mcu",
+      "canonical_name": "Ava Starr",
+      "aliases": [
+        "Ghost"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Hannah John-Kamen",
+      "first_film_appearance": "Ant-Man and the Wasp (2018)",
+      "character_role": "Former covert operative",
+      "abilities": [
+        "Quantum phase shifting",
+        "Can pass through solid objects under unstable quantum conditions"
+      ],
+      "equipment_and_technology": [
+        "Quantum stabilisation technology (film-specific)"
+      ],
+      "strengths": [
+        "Infiltration",
+        "Phasing"
+      ],
+      "known_limitations": [
+        "Quantum instability and need for stabilisation are central limitations"
+      ],
+      "affiliations": [
+        "S.H.I.E.L.D. (former)",
+        "New Avengers"
+      ],
+      "relationships": [
+        "Bill Foster"
+      ],
+      "movie_specific_feats": [
+        "Uses phasing to evade attacks and infiltrate secure locations"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "shuri_mcu",
+      "canonical_name": "Shuri",
+      "aliases": [
+        "Black Panther"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Letitia Wright",
+      "first_film_appearance": "Black Panther (2018)",
+      "character_role": "Wakandan scientist and ruler/Black Panther in later films",
+      "abilities": [
+        "Scientific and engineering expertise",
+        "Black Panther abilities in her role as the mantle-holder"
+      ],
+      "equipment_and_technology": [
+        "Wakandan technology",
+        "Black Panther suit"
+      ],
+      "strengths": [
+        "Innovation",
+        "Tactical problem-solving"
+      ],
+      "known_limitations": [
+        "Capabilities depend on equipment and mantle-specific enhancement"
+      ],
+      "affiliations": [
+        "Wakanda",
+        "Avengers (alliance context)"
+      ],
+      "relationships": [
+        "T'Challa",
+        "Ramonda",
+        "Okoye"
+      ],
+      "movie_specific_feats": [
+        "Develops advanced Wakandan technology and assumes the Black Panther mantle"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "namor_mcu",
+      "canonical_name": "Namor",
+      "aliases": [
+        "K'uk'ulkan"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Tenoch Huerta Mejía",
+      "first_film_appearance": "Black Panther: Wakanda Forever (2022)",
+      "character_role": "Talokanil ruler and warrior",
+      "abilities": [
+        "Superhuman strength and durability",
+        "Flight through ankle wings",
+        "Aquatic adaptation and enhanced abilities"
+      ],
+      "equipment_and_technology": [
+        "Talokanil weapons"
+      ],
+      "strengths": [
+        "Underwater combat",
+        "Aerial mobility",
+        "Leadership"
+      ],
+      "known_limitations": [
+        "Dehydration can weaken him"
+      ],
+      "affiliations": [
+        "Talokan"
+      ],
+      "relationships": [
+        "Namora",
+        "Talokanil people"
+      ],
+      "movie_specific_feats": [
+        "Leads Talokan in conflict with Wakanda"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "peggy_carter_mcu",
+      "canonical_name": "Peggy Carter",
+      "aliases": [
+        "Margaret Carter"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Hayley Atwell",
+      "first_film_appearance": "Captain America: The First Avenger (2011)",
+      "character_role": "Strategic agent and Steve Rogers' partner",
+      "abilities": [
+        "Elite intelligence and combat training",
+        "Strategic leadership"
+      ],
+      "equipment_and_technology": [
+        "Firearms and military equipment"
+      ],
+      "strengths": [
+        "Leadership",
+        "Intelligence operations"
+      ],
+      "known_limitations": [
+        "No superhuman abilities established in the film portrayal"
+      ],
+      "affiliations": [
+        "Strategic Scientific Reserve",
+        "S.H.I.E.L.D. (founding history)"
+      ],
+      "relationships": [
+        "Steve Rogers"
+      ],
+      "movie_specific_feats": [
+        "Helps establish the SSR and supports Steve Rogers' wartime missions"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "joaquin_torres_mcu",
+      "canonical_name": "Joaquin Torres",
+      "aliases": [
+        "Falcon"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Danny Ramirez",
+      "first_film_appearance": "Captain America: Brave New World (2025)",
+      "character_role": "U.S. Air Force officer and new Falcon",
+      "abilities": [
+        "Aerial combat using specialised flight gear",
+        "Military training"
+      ],
+      "equipment_and_technology": [
+        "Falcon flight suit and wings"
+      ],
+      "strengths": [
+        "Aerial reconnaissance",
+        "Team support"
+      ],
+      "known_limitations": [
+        "Relies on flight equipment and training"
+      ],
+      "affiliations": [
+        "U.S. Air Force",
+        "Captain America's team"
+      ],
+      "relationships": [
+        "Sam Wilson"
+      ],
+      "movie_specific_feats": [
+        "Takes on the Falcon identity after Sam becomes Captain America"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    },
+    {
+      "character_id": "cassie_lang_mcu",
+      "canonical_name": "Cassie Lang",
+      "aliases": [
+        "Stature"
+      ],
+      "continuity_id": "mcu_main",
+      "portrayed_by": "Kathryn Newton",
+      "first_film_appearance": "Ant-Man and the Wasp: Quantumania (2023)",
+      "character_role": "Young hero and Scott Lang's daughter",
+      "abilities": [
+        "Uses Pym Particle technology to change size"
+      ],
+      "equipment_and_technology": [
+        "Quantum suit"
+      ],
+      "strengths": [
+        "Size manipulation",
+        "Scientific curiosity"
+      ],
+      "known_limitations": [
+        "Suit-dependent abilities"
+      ],
+      "affiliations": [
+        "Ant-Man family",
+        "Young Avengers-related context not to be assumed as formal film membership"
+      ],
+      "relationships": [
+        "Scott Lang",
+        "Hope van Dyne"
+      ],
+      "movie_specific_feats": [
+        "Joins Scott in the Quantum Realm adventure"
+      ],
+      "profile_status": "film_baseline_seed",
+      "source_ids": [
+        "disney_doomsday_cast_2026"
+      ],
+      "notes": ""
+    }
+  ],
+  "source_registry": [
+    {
+      "source_id": "disney_doomsday_cast_2026",
+      "title": "Essential Marvel Studios' Avengers: Doomsday Cast & Characters",
+      "publisher": "Disney+",
+      "url": "https://www.disneyplus.com/en-gb/explore/articles/avengers-doomsday-cast-characters",
+      "source_type": "official_studio_platform_guide",
+      "reliability": "high_for_cast_and_basic_character_descriptions",
+      "used_for": "Doomsday cast, character identities, portrayals, selected movie-character descriptions",
+      "limitations": "Promotional guide, not a complete filmography or exhaustive powers reference."
+    },
+    {
+      "source_id": "disney_mcu_movie_order",
+      "title": "How to Watch the Marvel Movies in Release Date Order on Disney+",
+      "publisher": "Disney+",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "source_type": "official_studio_platform_guide",
+      "reliability": "high_for_mcu_movie_catalogue",
+      "used_for": "MCU movie context and release-order cross-checking",
+      "limitations": "Does not cover every Marvel film adaptation outside the MCU."
+    },
+    {
+      "source_id": "marvel_hq_doom",
+      "title": "Meet Doctor Doom — Marvel HQ",
+      "publisher": "Marvel HQ",
+      "url": "https://www.youtube.com/watch?v=6LZY4V9bzFY",
+      "source_type": "official_marvel_channel",
+      "reliability": "high_for_general_character_background",
+      "used_for": "Doom's general identity as scientist, sorcerer, ruler of Latveria and Fantastic Four adversary",
+      "limitations": "General franchise character description; not proof that every comic ability appears in the MCU film."
+    },
+    {
+      "source_id": "mcu_characters_wikipedia",
+      "title": "Characters of the Marvel Cinematic Universe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Characters_of_the_Marvel_Cinematic_Universe",
+      "source_type": "tertiary_reference",
+      "reliability": "medium_reference_only",
+      "used_for": "Cross-checking broad MCU character groupings",
+      "limitations": "Community edited; includes television as well as films. Do not use as sole authority."
+    },
+    {
+      "source_id": "avengers_mcu_wikipedia",
+      "title": "Avengers (Marvel Cinematic Universe)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Avengers_(Marvel_Cinematic_Universe)",
+      "source_type": "tertiary_reference",
+      "reliability": "medium_reference_only",
+      "used_for": "Cross-checking Avengers membership and film portrayals",
+      "limitations": "Community edited; verify important facts against films and official sources."
+    },
+    {
+      "source_id": "user_doomsday_watch_recap",
+      "title": "User's firsthand Avengers: Doomsday watch recap",
+      "publisher": "User-provided recollection",
+      "url": null,
+      "source_type": "user_firsthand_watch_recap",
+      "reliability": "primary_recollection_pending_scene_review",
+      "used_for": "Doomsday-specific scene events and character feats recalled by the user",
+      "limitations": "A recollection, not a transcript. Keep confidence and verification labels; do not silently promote uncertain details to verified canon."
+    }
+  ],
+  "schema_notes": {
+    "abilities": "Abilities explicitly established in the film portrayal or an official film character guide.",
+    "movie_specific_feats": "Concrete actions shown in films; do not use broad comic-book scaling.",
+    "known_limitations": "Observed constraints only; avoid invented weaknesses.",
+    "profile_status": "Seed labels indicate whether the card is a baseline profile, a cross-media reference, or requires more film verification.",
+    "source_ids": "Every card should cite at least one source_registry entry. User-recalled scenes must retain user provenance."
+  },
+  "data_quality_rules": [
+    "Do not treat a cast announcement as proof of a character's plot role or powers in a specific film.",
+    "Do not infer that two characters are identical because the same actor portrays them.",
+    "Keep MCU Peter Parker, Raimi Peter Parker and Amazing Spider-Man Peter Parker separate.",
+    "Keep Fox X-Men versions separate from MCU versions unless a crossover explicitly connects them.",
+    "Do not import comic feats, comic power levels or comic relationships into movie profiles without a clear film source.",
+    "For Who Would Win, compare only feats from the selected film versions and state assumptions.",
+    "Doomsday scene feats based on the user's recap are provisional recollections, not independently verified facts.",
+    "Mobius and John Walker have TV-origin information; do not silently mix TV-only details into a movie-only corpus."
+  ],
+  "known_gaps": [
+    "This is an initial seed with 30 character records, not an exhaustive Marvel character encyclopedia.",
+    "Several profiles need film-by-film feat extraction and source citations.",
+    "Some cast-guide characters originate in television; they are explicitly flagged.",
+    "Doomsday-specific feats should be linked to the separate user watch-notes file and reviewed scene by scene.",
+    "Older standalone Marvel film continuities need additional character cards in later versions."
+  ]
+}
